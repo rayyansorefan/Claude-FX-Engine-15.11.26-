@@ -1,15 +1,17 @@
-# Live positions (written 2026-11-30 08:45 UTC)
+# Live positions (written 2026-11-30 09:00 UTC)
 
-Unfinished setups: 4
+Unfinished setups: 5
 
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-11-20 04:00
-  FILLED at 208.62100. entry 208.62700 stop 210.31726 target 205.24648. Unrealised -0.13R, best so far +0.93R, worst -0.52R. Target is 2.13R away. Held 1784 of 1920 five-minute bars (11h until the time limit).
+  FILLED at 208.62100. entry 208.62700 stop 210.31726 target 205.24648. Unrealised -0.12R, best so far +0.93R, worst -0.52R. Target is 2.11R away. Held 1787 of 1920 five-minute bars (11h until the time limit).
 - EURGBP SHORT asia_breakout [TRIGGERED] created 2026-11-27 09:00
-  FILLED at 0.83528. entry 0.83534 stop 0.83603 target 0.83396. Unrealised +0.99R, best so far +1.87R, worst -0.49R. Target is 0.93R away. Held 284 of 384 five-minute bars (8h until the time limit).
+  FILLED at 0.83528. entry 0.83534 stop 0.83603 target 0.83396. Unrealised +0.84R, best so far +1.87R, worst -0.49R. Target is 1.07R away. Held 287 of 384 five-minute bars (8h until the time limit).
 - NZDUSD SHORT asia_breakout [TRIGGERED] created 2026-11-30 08:00
-  FILLED at 0.54431. entry 0.54437 stop 0.54553 target 0.54204. Unrealised -0.13R, best so far +0.00R, worst -0.82R. Target is 2.09R away. Held 8 of 384 five-minute bars (31h until the time limit).
+  FILLED at 0.54431. entry 0.54437 stop 0.54553 target 0.54204. Unrealised -0.04R, best so far +0.00R, worst -0.82R. Target is 2.00R away. Held 11 of 384 five-minute bars (31h until the time limit).
 - EURJPY SHORT trend_pullback [TRIGGERED] created 2026-11-30 08:00
-  FILLED at 174.18200. entry 174.18800 stop 174.49681 target 173.57039. Unrealised -0.44R, best so far +0.10R, worst -0.81R. Target is 2.42R away. Held 8 of 384 five-minute bars (31h until the time limit).
+  FILLED at 174.18200. entry 174.18800 stop 174.49681 target 173.57039. Unrealised -0.42R, best so far +0.10R, worst -0.81R. Target is 2.40R away. Held 11 of 384 five-minute bars (31h until the time limit).
+- AUDUSD SHORT asia_breakout [PUBLISHED] created 2026-11-30 09:00
+  not filled yet. entry 0.66197 stop 0.66344 target 0.65904. Expires in 4.0h. Price is -0.00R from entry (positive = entry still ahead).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
