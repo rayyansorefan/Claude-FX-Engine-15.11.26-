@@ -148,8 +148,36 @@ def _gate_session(d, sym, pos):
     return hour in s
 
 
-def run_variant(variant, tfname, frames_tf, m5s, use_invalidation=True, rng=None, gate=None):
-    """gate: None, "regime", or "session" to filter setups by volatility regime or optimal session hours."""
+def _gate_htf_align(h4, pos, direction, stype):
+    """HTF alignment gate: entries only when H4 trend matches entry type.
+    - Breakout: only when H4 is also breaking (close at 55-bar extreme)
+    - Reversion: only when H4 is consolidating (not at extreme)"""
+    if h4 is None or len(h4) < 60 or pos >= len(h4):
+        return True  # Can't evaluate; allow entry
+
+    h = h4.iloc[pos]
+    if np.isnan(h.bid_c):
+        return True
+
+    # 55-bar high/low for breakout detection
+    hi = h4.bid_h.iloc[max(0, pos-54):pos+1].max()
+    lo = h4.bid_l.iloc[max(0, pos-54):pos+1].min()
+    at_high = abs(h.bid_c - hi) / h.atr < 0.1 if h.atr > 0 else False
+    at_low = abs(h.bid_c - lo) / h.atr < 0.1 if h.atr > 0 else False
+
+    if "breakout" in stype.lower():
+        # Breakout: only when H4 is also at an extreme (breaking)
+        if direction == "long":
+            return at_high  # Entry long when H4 is at 55-bar high
+        else:
+            return at_low   # Entry short when H4 is at 55-bar low
+    else:  # reversion/range
+        # Reversion: only when H4 is in the middle (not breaking)
+        return not (at_high or at_low)
+
+
+def run_variant(variant, tfname, frames_tf, m5s, use_invalidation=True, rng=None, gate=None, h4_frames=None):
+    """gate: None, "regime", "session", or "htf" to filter setups by volatility regime, session hours, or HTF alignment."""
     tf = tf_delta(tfname)
     sigs = signals_for(variant, frames_tf)
     trail = variant.endswith("_trail")
@@ -161,12 +189,15 @@ def run_variant(variant, tfname, frames_tf, m5s, use_invalidation=True, rng=None
         d, m5 = frames_tf[sym], m5s[sym]
         if sym != cur:
             cur, arr = sym, bar_arrays(m5)
+        h4 = h4_frames.get(sym) if h4_frames else None
         free_until = pd.Timestamp.min.tz_localize("UTC")
         for row in sig.itertuples():
             # Apply gates
             if gate == "regime" and not _gate_regime(d, row.pos):
                 continue
             if gate == "session" and not _gate_session(d, sym, row.pos):
+                continue
+            if gate == "htf" and not _gate_htf_align(h4, row.pos, row.direction, stype):
                 continue
             created = d.index[row.pos] + tf
             if created < free_until:
@@ -260,7 +291,7 @@ def render(res) -> str:
 
 
 def main(root="data/candles", reg=Path("docs/trials.jsonl"), out=Path("docs/results"), variants=VARIANTS, gate=None):
-    """gate: None (baseline), "regime", or "session" to filter setups."""
+    """gate: None (baseline), "regime", "session", or "htf" to filter setups."""
     def load_m5(sym):
         d = store.load(sym, "M5", Path(root))
         if d.empty:
@@ -279,7 +310,8 @@ def main(root="data/candles", reg=Path("docs/trials.jsonl"), out=Path("docs/resu
     n_trials = trials.count_trials(reg) + (1 if pending else 0)
     res = dict(version=f"R0-M5{gate_suffix}", n_trials=n_trials, period=[str(min(f.index.min() for f in frames["H4"].values())), str(max(f.index.max() for f in frames["H4"].values()))], summary={})
     for variant, tfname in variants:
-        df, pool = run_variant(variant, tfname, frames[tfname], m5s, gate=gate)
+        h4f = frames["H4"] if gate == "htf" else None
+        df, pool = run_variant(variant, tfname, frames[tfname], m5s, gate=gate, h4_frames=h4f)
         res["summary"][variant] = summarise(df, pool, n_trials)
         print(f"{variant}{gate_suffix}: {len(df)} signals → {df[f'trig_stressed'].sum()} scored (gate={'none' if not gate else gate})", flush=True)
         if len(df):
@@ -295,5 +327,5 @@ def main(root="data/candles", reg=Path("docs/trials.jsonl"), out=Path("docs/resu
 
 
 if __name__ == "__main__":
-    gate = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("regime", "session") else None
+    gate = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("regime", "session", "htf") else None
     main(gate=gate)

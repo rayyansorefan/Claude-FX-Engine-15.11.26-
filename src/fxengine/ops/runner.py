@@ -28,6 +28,7 @@ JOBS = {
     "r0": ".venv/bin/python -m fxengine.backtest.run_m5",
     "r0_regime": ".venv/bin/python -m fxengine.backtest.run_m5 regime",
     "r0_session": ".venv/bin/python -m fxengine.backtest.run_m5 session",
+    "r0_htf": ".venv/bin/python -m fxengine.backtest.run_m5 htf",
     "batch3": "bash deploy/run_batch3.sh",
     "rates": ".venv/bin/python -m fxengine.data.rates",
     "tests": ".venv/bin/pytest -q",
