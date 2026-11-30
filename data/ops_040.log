@@ -1,2 +1,3 @@
 v1_M15_htf: 20105 signals → 18568 scored (gate=htf)
 v1_H1_htf: 7634 signals → 7108 scored (gate=htf)
+E1_strength_htf: 638 signals → 622 scored (gate=htf)
