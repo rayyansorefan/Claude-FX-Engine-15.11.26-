@@ -261,7 +261,7 @@ def run_cycle(conn, env, now, send=telegram.send, root=store.ROOT, refresh_fn=No
         DB.kv_set(conn, "consec_err", n)
         if "401" in note:                                    # OANDA rejected the login: never transient-harmless, so tell the owner at once (then at most every 6 hours), not only after 3 failures in a row
             last = DB.kv_get(conn, "auth_alert_ts")
-            if not last or (pd.Timestamp(now) - pd.Timestamp(last)) >= pd.Timedelta(hours=6):
+            if not last or (now - pd.Timestamp(last, tz="UTC")) >= pd.Timedelta(hours=6):
                 send(env, M.engine_error(n, note))
                 DB.kv_set(conn, "auth_alert_ts", str(now))
         elif n == 3 or n % ERR_ALERT_EVERY == 0:
