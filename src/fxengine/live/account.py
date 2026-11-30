@@ -60,10 +60,10 @@ def replay(setups: list[dict], px: dict) -> dict:
     """setups: dicts with run_id, created (ts), end (ts when the cash is released: resolved, expired or invalidated; None = still active), pair, lots (the £20-risk lots),
     net_r (None until resolved), per_lot (optional, GBP value of one lot; else from px) and lots_account (optional: a decision already stored at publish time, kept as is).
     Walks them in creation order. Returns {run_id: dict(lots, value, scale, taken, why)} where scale = lots held / lots for £20 risk (multiplies that setup's £ result)."""
-    rows = sorted(setups, key=lambda s: pd.Timestamp(s["created"]))
+    rows = sorted(setups, key=lambda s: pd.Timestamp(s["created"], tz="UTC"))
     out: dict = {}
     for s in rows:
-        t = pd.Timestamp(s["created"])
+        t = pd.Timestamp(s["created"], tz="UTC")
         realised = 0.0
         exposure = 0.0
         for o in rows:
@@ -71,7 +71,7 @@ def replay(setups: list[dict], px: dict) -> dict:
                 continue
             d = out[o["run_id"]]
             e = o.get("end")
-            if e is not None and pd.Timestamp(e) <= t:
+            if e is not None and pd.Timestamp(e, tz="UTC") <= t:
                 if d["taken"] and o.get("net_r") is not None:
                     realised += float(o["net_r"]) * RISK * d["scale"]
             elif d["taken"]:
