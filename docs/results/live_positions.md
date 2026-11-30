@@ -1,13 +1,13 @@
-# Live positions (written 2026-11-30 17:35 UTC)
+# Live positions (written 2026-11-30 17:45 UTC)
 
 Unfinished setups: 3
 
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-11-20 04:00
-  FILLED at 208.62100. entry 208.62700 stop 210.31726 target 205.24648. Unrealised +0.32R, best so far +0.93R, worst -0.52R. Target is 1.68R away. Held 1890 of 1920 five-minute bars (2h until the time limit).
+  FILLED at 208.62100. entry 208.62700 stop 210.31726 target 205.24648. Unrealised +0.34R, best so far +0.93R, worst -0.52R. Target is 1.65R away. Held 1892 of 1920 five-minute bars (2h until the time limit).
 - AUDUSD SHORT asia_breakout [TRIGGERED] created 2026-11-30 09:00
-  FILLED at 0.66191. entry 0.66197 stop 0.66344 target 0.65904. Unrealised +0.83R, best so far +1.73R, worst -0.39R. Target is 1.12R away. Held 102 of 384 five-minute bars (24h until the time limit).
+  FILLED at 0.66191. entry 0.66197 stop 0.66344 target 0.65904. Unrealised +0.81R, best so far +1.73R, worst -0.39R. Target is 1.14R away. Held 104 of 384 five-minute bars (23h until the time limit).
 - EURUSD SHORT asia_breakout [RESOLVED] created 2026-11-30 10:00
-  FILLED at 1.09007. entry 1.09014 stop 1.09180 target 1.08683. Unrealised +1.81R, best so far +2.10R, worst -0.58R. Target is 0.14R away. Held 78 of 384 five-minute bars (26h until the time limit).
+  FILLED at 1.09007. entry 1.09014 stop 1.09180 target 1.08683. Unrealised +1.80R, best so far +2.10R, worst -0.58R. Target is 0.15R away. Held 78 of 384 five-minute bars (26h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
