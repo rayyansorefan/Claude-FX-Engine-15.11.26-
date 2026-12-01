@@ -1,9 +1,9 @@
-# Live positions (written 2026-12-01 15:20 UTC)
+# Live positions (written 2026-12-01 15:30 UTC)
 
 Unfinished setups: 1
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.17R, best so far +0.24R, worst -0.40R. Target is 1.82R away. Held 279 of 1920 five-minute bars (137h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.06R, best so far +0.24R, worst -0.40R. Target is 1.93R away. Held 281 of 1920 five-minute bars (137h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
