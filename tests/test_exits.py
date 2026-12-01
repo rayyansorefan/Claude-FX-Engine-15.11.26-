@@ -32,6 +32,8 @@ def test_frozen_exit_gives_back_everything():
 def test_profit_protecting_rules_save_the_reversal_without_closing_at_market():
     base = _track().outcome.net_r
     for rule in X.RULES:
+        if X.RULES[rule][0] == "stall":                                       # stall rules act on trades that never got going: see test_exit_stall.py
+            continue
         t = _track(rule)
         assert t.outcome.net_r > base + 1.0, (rule, t.outcome.net_r)          # exits in profit (or at least near break-even) instead of -1R
 
