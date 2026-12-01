@@ -2,8 +2,8 @@
 
 ## What "self-improving" means here
 - NOT allowed: the engine rewriting its own code, gates, stops, targets, risk cap or the holdout. Parameters are frozen per version (CLAUDE.md).
-- Allowed: a closed loop that proposes one pre-registered change at a time, tests it offline, shadow-tests it live, and promotes it only with owner approval and auto-rollback.
-- Entries and sizing never change automatically (CLAUDE.md). Decision needed from Rayyan: does the search family include entry filters, or exits and sizing only?
+- Allowed: a closed loop that proposes one pre-registered change at a time, tests it offline, shadow-tests it live, and promotes it automatically when the pre-registered rule passes, with auto-rollback and a change log. Rayyan can veto any change.
+- Decision (2026-12-01, Rayyan): entries included, autonomous with guardrails. CLAUDE.md amended to match.
 
 ## Honest constraints
 - No edge has been found yet (7 variants + 5 strategies failed, docs/REJECTED.md). A loop amplifies a real signal; with none it finds the least-bad losers.
@@ -16,7 +16,7 @@
 2. JUDGE OFFLINE: walk-forward folds on history before 2026-05-15 only. Same track_arrays path as live. Stressed costs. Pass = CI low > 0 vs baseline AND Sharpe up > 0.1 (same rule as E8-E10) AND minimum trade count AND no single fold carries the result AND survives +/-20% parameter jitter.
 3. HOLDOUT: one open per surviving candidate, budget capped per quarter, logged in the ledger.
 4. SHADOW LIVE: survivors run as scored-not-taken via learn/review.py shadow_one. Zero account risk.
-5. PROMOTE: pre-registered rule (min shadow trades, mean R above baseline, CI low above a stated floor). Promotion needs Rayyan's approval (ops/promotions_approved.json). Auto-rollback on the pre-set drawdown breach.
+5. PROMOTE: pre-registered rule (min shadow trades, mean R above baseline, CI low above a stated floor). Promotion is automatic when the rule passes, logged, reported, and vetoable (ops/promotions_veto.json). Auto-rollback on the pre-set drawdown breach.
 6. REPORT: weekly to docs/results and Telegram (Friday).
 
 ## Work packages (sequenced; one per session; each reviewed before push)
@@ -25,7 +25,7 @@
 - WP2: offline walk-forward evaluator wrapping run_m5 / track_arrays on pre-holdout data. Runs as an ops job with a memory cap.
 - WP3: holdout gate with budget ledger. Refuses a second open of the same candidate.
 - WP4: shadow runner in the live loop, reusing shadow_one. Scored, not taken.
-- WP5: promotion and rollback. Owner approval file required. Tests prove rollback fires.
+- WP5: automatic promotion and rollback. Veto file honoured. Tests prove rollback fires and veto blocks promotion.
 - WP6: weekly self-review report (what was tried, how many, what survived, what was rejected and why).
 
 ## Dependencies

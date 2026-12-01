@@ -21,9 +21,9 @@ No code reused from the old ChatGPT engine.
 - Live loop = one supervised long-running process. GitHub Actions only as backup.
 - Every setup: immutable record, one run_id from creation → alerts → outcome.
 - Same code path for backtest, replay and live: `engine.tracker.track_arrays` on M5 bars (research rerun R0 and live loop).
-- Parameters frozen per version. One change at a time. Adapt only at scheduled
-  offline walk-forward reviews.
-- Never loosen a gate without telling Rayyan. Report negative results plainly.
+- Parameters versioned. Autonomous change only through the guarded loop in docs/SELF_IMPROVEMENT_PLAN.md: one pre-registered change per candidate, offline walk-forward test, holdout budget, shadow test, automatic rollback, change log. Rayyan can veto any change at any time.
+- Never loosen a gate silently: every change is logged and reported. Report negative results plainly.
+- Guardrails Rayyan has not waived: paper only, no real orders, no leverage, £20 risk cap, holdout budget, rollback.
 
 ## Key decisions (Phase 0, 2026-11-15)
 - Account (2026-11-19, Rayyan): NO leverage/margin; only the £2,500 is used. Lots held = min(£20-risk lots, lots the FREE cash can fully pay for) (live/account.py); £20 is a cap, not a target; unaffordable setups are still published and scored, just not 'taken'. Earlier: treat as £2,500 (real demo is £5,000 GBP on Pepperstone cTrader UK DEMO; login kept out of git). Risk per trade = £20 (1R). Lot size computed from stop distance.
@@ -39,6 +39,7 @@ No code reused from the old ChatGPT engine.
   on every refresh. Served privately (Tailscale). No GitHub Pages, no public URL. Never show invented numbers.
 - Data: OANDA practice REST (read-only), bid/ask M5, 10 pairs. Dukascopy blocked (429); cTrader needs KYC (dropped).
   OANDA token + Telegram token live only in .env (never commit). Credentials via the secure form or `read -s`.
+- Owner decision (2026-12-01): autonomy with guardrails. Goals: Sunday-to-Friday monitoring with technicals, macro and news; accurate long/short entries; self-improvement of strategies, losing-trade and winning-trade causes, and in-trade management. Paper account GBP 2,500. Owner reviews reports, does not need to ask for updates. Any outcome target is an aim, not a promise; negative results are reported plainly.
 
 ## Status of research (2026-11-27)
 - 7 strategy variants ALL failed (docs/REJECTED.md). Holdout (>=2026-05-15) never opened. Live setups labelled UNPROVEN.
@@ -58,6 +59,6 @@ No code reused from the old ChatGPT engine.
 
 ## Workflow
 - Work on branch `engine`; commit often with tests passing.
-- Learning loop (docs/LEARNING.md): shadow-replay exits, scheduled evidence-gated promotion, auto-rollback; entries/sizing never auto-change.
+- Learning loop (docs/LEARNING.md): shadow-replay exits, evidence-gated promotion, auto-rollback. Entries and sizing may change autonomously only through the guarded loop (see Hard rules).
 - Update STATUS.md at the end of every session and at every checkpoint.
 - Python 3.11+, pandas, numpy, pyarrow, requests, sqlite3, pytest. Keep deps minimal.
