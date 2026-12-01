@@ -27,7 +27,9 @@ Engine error blocked all new setups this morning: `ValueError: Cannot pass a dat
 
 Replaced all problematic pd.Timestamp() calls (5 locations across 2 files). Pushed to engine branch (02f3b0c). VM deploy NOT yet confirmed.
 
-**Test suite is NOT green (2026-12-01):** 148 pass, 2 fail, 5 error. Not caused by the tzinfo fix. test_reinforce.py expects REDUCED at 6 trades but the 15-trade gate (MIN_LIVE_TRADES) now correctly blocks it; test_monitor.py uses a missing `conn` fixture. To fix before any new learning work.
+**Test suite green (2026-12-01):** 155 pass. Fixed: test_reinforce.py used 6 trades where the 15-trade gate (MIN_LIVE_TRADES) applies; test_monitor.py had a missing `conn` fixture and setups/outcomes joined on different run_ids.
+
+**Blocked:** FCS API (macro/news candidate) could not be checked from this session (fcsapi.com not reachable). Its no-card claim is unverified.
 
 **Next:** Deploy to VM via update_vm.sh to resume live loop and new setups.
 
