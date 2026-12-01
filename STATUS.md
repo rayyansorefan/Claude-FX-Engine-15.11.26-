@@ -99,3 +99,9 @@ bulk route is Requester-Pays (costs money). See docs/DATA_SOURCES.md.
 - New candidate exit rules D1 (3h) and D2 (6h): a trade that never reaches +0.2R has its stop moved to -0.5R. Pre-registered in docs/EXPERIMENTS.md. Stop-only, never close at market. Live behaviour unchanged.
 - Blocked: offline test needs price history on the VM, and the VM results channel has been silent since 16 Nov. Shadow replay on live setups runs automatically once the VM is running the latest code.
 - Next: confirm the VM is running the latest code; then run the exit-rule test including D1/D2 when history is available.
+
+## News feed (2026-12-02)
+- Built: `src/fxengine/live/news_feed.py` captures raw FCS API responses. Budget-checked (450 of 500 monthly calls), key never written to files or messages. Inert until `.env` has FCS_API_KEY and FCS_API_BASE.
+- Blocked: FCS API address (FCS_API_BASE) is needed from the docs, and the key must be added to the VM's .env by Rayyan from a laptop.
+- Next: after one real capture, check the saved sample in data/news/raw/ and write the parser.
+- Monitor report money now uses the size the account held (ops/monitor.py).
