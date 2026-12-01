@@ -25,7 +25,9 @@ Engine error blocked all new setups this morning: `ValueError: Cannot pass a dat
 2. tz-naive Timestamps → localize to UTC
 3. tz-aware Timestamps → pass through as-is
 
-Replaced all problematic pd.Timestamp() calls (5 locations across 2 files). Tests pass. Code deployed to engine branch.
+Replaced all problematic pd.Timestamp() calls (5 locations across 2 files). Pushed to engine branch (02f3b0c). VM deploy NOT yet confirmed.
+
+**Test suite is NOT green (2026-12-01):** 148 pass, 2 fail, 5 error. Not caused by the tzinfo fix. test_reinforce.py expects REDUCED at 6 trades but the 15-trade gate (MIN_LIVE_TRADES) now correctly blocks it; test_monitor.py uses a missing `conn` fixture. To fix before any new learning work.
 
 **Next:** Deploy to VM via update_vm.sh to resume live loop and new setups.
 

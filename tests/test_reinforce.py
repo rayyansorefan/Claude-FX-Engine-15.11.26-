@@ -17,7 +17,7 @@ def test_history_is_the_starting_point_and_live_results_move_the_weight(tmp_path
     w0 = RF.weights(c)
     assert abs(w0["asia_breakout"]["w"] - RF.PRIOR["asia_breakout"][0]) < 1e-9 and w0["E1_strength"]["action"] == "NORMAL"      # -0.055 is just under the favoured line
     _trades(c, "asia_breakout", [1.9, 1.9, 1.9, -1.1, 1.9, -1.1])                                                               # a good run lifts it
-    _trades(c, "trend_pullback", [-1.1] * 6)                                                                                    # six straight losses on top of -0.15R history pull it down
+    _trades(c, "trend_pullback", [-1.1] * 9 + [0.5] * 6)                                                                        # 15 live trades (MIN_LIVE_TRADES gate): net losses pull it under -0.20R
     w = RF.weights(c)
     assert w["asia_breakout"]["w"] > w0["asia_breakout"]["w"] and w["asia_breakout"]["action"] == "FAVOURED"
     assert w["trend_pullback"]["w"] < w0["trend_pullback"]["w"] and w["trend_pullback"]["action"] == "REDUCED"
@@ -44,7 +44,7 @@ def test_nightly_announces_only_changes_and_logs_them(tmp_path):
     now = pd.Timestamp("2026-11-27 21:20", tz="UTC")
     first = RF.nightly(c, now)                                            # first night: announces the starting position once
     assert len(first) == 1 and first[0].startswith("🧭 REINFORCEMENT")
-    _trades(c, "trend_pullback", [-1.1] * 6)
+    _trades(c, "trend_pullback", [-1.1] * 9 + [0.5] * 6)
     msgs = RF.nightly(c, now + pd.Timedelta(days=1))
     assert len(msgs) == 1 and "trend_pullback NORMAL → REDUCED" in msgs[0]
     assert RF.nightly(c, now + pd.Timedelta(days=2)) == []                # no change, no message
