@@ -51,6 +51,15 @@ def _num(v):
     return None if v is None or (isinstance(v, float) and math.isnan(v)) else float(v)
 
 
+def _utc(val):
+    """Convert to tz-aware UTC Timestamp. Handles strings, tz-naive and tz-aware inputs."""
+    if val is None:
+        return None
+    if isinstance(val, pd.Timestamp):
+        return val if val.tz else val.tz_localize("UTC")
+    return pd.Timestamp(val, tz="UTC")
+
+
 def to_setup(c) -> Setup:
     ratio = TFMIN[c["tf"]] // 5
     return Setup(run_id=c["run_id"], symbol=c["pair"], direction=c["direction"], setup_type=c["type"], version="live-v1",
@@ -96,9 +105,9 @@ def _alert(conn, env, send, c, idx, kind, text, event_ts, now, expires=None):
         conn.execute("INSERT OR REPLACE INTO alerts VALUES(?,?,?,?,?,?,?,?,?)", (c["run_id"], idx, "SUPPRESSED-" + kind, str(event_ts), str(pd.Timestamp(now)), 0.0, 0, 1, "(duplicate suppressed)"))
         conn.commit()
         return True
-    sent = pd.Timestamp(now)
-    lat = (sent - pd.Timestamp(event_ts, tz="UTC")).total_seconds()
-    late = int(kind == "NEW" and sent > pd.Timestamp(c["expires"], tz="UTC"))
+    sent = _utc(now)
+    lat = (sent - _utc(event_ts)).total_seconds()
+    late = int(kind == "NEW" and sent > _utc(c["expires"]))
     # RECORD FIRST, THEN SEND (outbox): if the process is killed between sending and recording, the old order lost the record and the restart sent the message again.
     # Now a kill leaves an unsent row that retry_unsent() sends exactly once.
     conn.execute("INSERT OR REPLACE INTO alerts VALUES(?,?,?,?,?,?,?,?,?)", (c["run_id"], idx, kind, str(event_ts), str(sent), lat, late, 0, text))
@@ -131,7 +140,7 @@ def publish(conn, env, send, cands, now, px=None):
     # Guarantee each strategy at least one slot every 72h (round-robin fallback; prevents starvation of reduced strategies)
     last_pub = {}
     for r in conn.execute("SELECT type, MAX(day) FROM setups GROUP BY type"):
-        last_pub[r[0]] = pd.Timestamp(r[1], tz="UTC") if r[1] else None
+        last_pub[r[0]] = _utc(r[1]) if r[1] else None
     for c in sorted(cands, key=(lambda x: RF.order_key(wts, x)) if wts else (lambda x: -x["score"])):
         if c["pair"] in active_pairs or not (PUBLISH_HOURS[0] <= now.hour < PUBLISH_HOURS[1]):
             continue
@@ -261,7 +270,7 @@ def run_cycle(conn, env, now, send=telegram.send, root=store.ROOT, refresh_fn=No
         DB.kv_set(conn, "consec_err", n)
         if "401" in note:                                    # OANDA rejected the login: never transient-harmless, so tell the owner at once (then at most every 6 hours), not only after 3 failures in a row
             last = DB.kv_get(conn, "auth_alert_ts")
-            if not last or (now - pd.Timestamp(last, tz="UTC")) >= pd.Timedelta(hours=6):
+            if not last or (now - _utc(last)) >= pd.Timedelta(hours=6):
                 send(env, M.engine_error(n, note))
                 DB.kv_set(conn, "auth_alert_ts", str(now))
         elif n == 3 or n % ERR_ALERT_EVERY == 0:

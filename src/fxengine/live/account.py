@@ -13,6 +13,15 @@ UNITS = 100_000.0
 MIN_LOT = 0.01
 
 
+def _utc(val):
+    """Convert to tz-aware UTC Timestamp. Handles strings, tz-naive and tz-aware inputs."""
+    if val is None:
+        return None
+    if isinstance(val, pd.Timestamp):
+        return val if val.tz else val.tz_localize("UTC")
+    return pd.Timestamp(val, tz="UTC")
+
+
 def gbp_per_base_unit(symbol: str, px: dict) -> float | None:
     """GBP value of ONE unit of the pair's base currency (needs GBPUSD, EURGBP, AUDUSD, NZDUSD as relevant)."""
     try:
@@ -60,10 +69,10 @@ def replay(setups: list[dict], px: dict) -> dict:
     """setups: dicts with run_id, created (ts), end (ts when the cash is released: resolved, expired or invalidated; None = still active), pair, lots (the £20-risk lots),
     net_r (None until resolved), per_lot (optional, GBP value of one lot; else from px) and lots_account (optional: a decision already stored at publish time, kept as is).
     Walks them in creation order. Returns {run_id: dict(lots, value, scale, taken, why)} where scale = lots held / lots for £20 risk (multiplies that setup's £ result)."""
-    rows = sorted(setups, key=lambda s: pd.Timestamp(s["created"], tz="UTC"))
+    rows = sorted(setups, key=lambda s: _utc(s["created"]))
     out: dict = {}
     for s in rows:
-        t = pd.Timestamp(s["created"], tz="UTC")
+        t = _utc(s["created"])
         realised = 0.0
         exposure = 0.0
         for o in rows:
@@ -71,7 +80,7 @@ def replay(setups: list[dict], px: dict) -> dict:
                 continue
             d = out[o["run_id"]]
             e = o.get("end")
-            if e is not None and pd.Timestamp(e, tz="UTC") <= t:
+            if e is not None and _utc(e) <= t:
                 if d["taken"] and o.get("net_r") is not None:
                     realised += float(o["net_r"]) * RISK * d["scale"]
             elif d["taken"]:
