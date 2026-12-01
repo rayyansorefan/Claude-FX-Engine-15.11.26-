@@ -93,3 +93,9 @@ bulk route is Requester-Pays (costs money). See docs/DATA_SOURCES.md.
    + slow downloader (1 worker, 1 req/2s, resumable) and verify against a known candle.
 2. Otherwise build `data/ctrader.py` once Rayyan has Open API credentials, or OANDA practice.
 3. Then: Parquet store, data-quality report, known-gaps log; finish Phase 1.
+
+## Trading side checkpoint (2026-12-01)
+- Tests: 162 pass.
+- New candidate exit rules D1 (3h) and D2 (6h): a trade that never reaches +0.2R has its stop moved to -0.5R. Pre-registered in docs/EXPERIMENTS.md. Stop-only, never close at market. Live behaviour unchanged.
+- Blocked: offline test needs price history on the VM, and the VM results channel has been silent since 16 Nov. Shadow replay on live setups runs automatically once the VM is running the latest code.
+- Next: confirm the VM is running the latest code; then run the exit-rule test including D1/D2 when history is available.
