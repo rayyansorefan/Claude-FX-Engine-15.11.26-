@@ -1,6 +1,6 @@
-"""The no-leverage paper account (owner rule: the £2,500 balance is the most that can be in positions at once; no margin).
+"""The paper account (owner rule, changed 2026-12-01: leverage up to 1:30; the £2,500 balance is the margin, so the margin of open positions must fit in it).
 Every FX setup is still PUBLISHED and SCORED exactly as before (research is unchanged). This module decides how many lots the £2,500 account could actually hold:
-  lots held = min(lots for £20 risk, lots whose full value fits in the FREE cash), free cash = balance - value of positions open or waiting to fill.
+  lots held = min(lots for £20 risk, lots whose margin (value / LEVERAGE) fits in the FREE cash), free cash = balance - margin of positions open or waiting to fill.
 A setup that finds no free cash is NOT TAKEN in the account (it is still published and scored). One function serves both new setups (at publish time) and the replay of all past/open ones.
 Position value = lots x 100,000 base units converted to pounds. Hypothetical only: nothing is ever ordered."""
 from __future__ import annotations
@@ -11,6 +11,7 @@ ACCOUNT = 2500.0
 RISK = 20.0
 UNITS = 100_000.0
 MIN_LOT = 0.01
+LEVERAGE = 30.0                                 # UK retail FX limit; owner decision 2026-12-01
 
 
 def _utc(val):
@@ -47,10 +48,10 @@ def per_lot_gbp(symbol: str, px: dict) -> float | None:
 
 
 def affordable_lots(wanted: float, per_lot: float | None, free: float) -> float:
-    """Largest 0.01-lot step that is <= the wanted lots and whose full value fits in the free cash (0.0 = cannot afford even the minimum)."""
+    """Largest 0.01-lot step that is <= the wanted lots and whose margin fits in the free cash (0.0 = cannot afford even the minimum)."""
     if not per_lot or per_lot <= 0 or wanted <= 0 or free <= 0:
         return 0.0
-    cap = math.floor(free / per_lot * 100 + 1e-9) / 100
+    cap = math.floor(free * LEVERAGE / per_lot * 100 + 1e-9) / 100
     lots = min(wanted, cap)
     return lots if lots >= MIN_LOT else 0.0
 
@@ -85,7 +86,7 @@ def replay(setups: list[dict], px: dict) -> dict:
                     realised += float(o["net_r"]) * RISK * d["scale"]
             elif d["taken"]:
                 exposure += d["value"]
-        free = ACCOUNT + realised - exposure
+        free = ACCOUNT + realised - exposure / LEVERAGE
         want = float(s.get("lots") or 0.0)
         pl = s.get("per_lot") or per_lot_gbp(s["pair"], px)
         if s.get("lots_account") is not None and pl:
@@ -94,7 +95,7 @@ def replay(setups: list[dict], px: dict) -> dict:
             lots = affordable_lots(want, pl, free)
         taken = lots >= MIN_LOT and bool(pl)
         out[s["run_id"]] = dict(lots=lots if taken else 0.0, value=(lots * pl) if taken else 0.0, scale=(lots / want) if (taken and want) else 0.0, taken=taken,
-                                free_before=round(free, 2), why="" if taken else ("strategy on probation" if s.get("suspended") else "no free cash in the £2,500 account" if pl else "no price to value the position"))
+                                free_before=round(free, 2), why="" if taken else ("strategy on probation" if s.get("suspended") else "no free margin in the £2,500 account" if pl else "no price to value the position"))
     return out
 
 
@@ -120,4 +121,4 @@ def free_cash_now(conn, px: dict) -> float:
     rows = rows_from_db(conn)
     rp = replay(rows, px)
     realised = sum(float(r["net_r"]) * RISK * rp[r["run_id"]]["scale"] for r in rows if r["end"] is not None and r["net_r"] is not None and rp[r["run_id"]]["taken"])
-    return ACCOUNT + realised - exposure_now(rp, rows)
+    return ACCOUNT + realised - exposure_now(rp, rows) / LEVERAGE

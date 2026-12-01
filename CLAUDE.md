@@ -23,10 +23,10 @@ No code reused from the old ChatGPT engine.
 - Same code path for backtest, replay and live: `engine.tracker.track_arrays` on M5 bars (research rerun R0 and live loop).
 - Parameters versioned. Autonomous change only through the guarded loop in docs/SELF_IMPROVEMENT_PLAN.md: one pre-registered change per candidate, offline walk-forward test, holdout budget, shadow test, automatic rollback, change log. Rayyan can veto any change at any time.
 - Never loosen a gate silently: every change is logged and reported. Report negative results plainly.
-- Guardrails Rayyan has not waived: paper only, no real orders, no leverage, £20 risk cap, holdout budget, rollback.
+- Guardrails Rayyan has not waived: paper only, no real orders, leverage capped at 1:30, £20 risk cap, holdout budget, rollback.
 
 ## Key decisions (Phase 0, 2026-11-15)
-- Account (2026-11-19, Rayyan): NO leverage/margin; only the £2,500 is used. Lots held = min(£20-risk lots, lots the FREE cash can fully pay for) (live/account.py); £20 is a cap, not a target; unaffordable setups are still published and scored, just not 'taken'. Earlier: treat as £2,500 (real demo is £5,000 GBP on Pepperstone cTrader UK DEMO; login kept out of git). Risk per trade = £20 (1R). Lot size computed from stop distance.
+- Account (changed 2026-12-01, Rayyan; previously no leverage): leverage up to 1:30 on paper. Lots held = min(£20-risk lots, lots whose margin fits the FREE cash) (live/account.py); £20 is a cap, not a target; unaffordable setups are still published and scored, just not 'taken'. Earlier: treat as £2,500 (real demo is £5,000 GBP on Pepperstone cTrader UK DEMO; login kept out of git). Risk per trade = £20 (1R). Lot size computed from stop distance.
 - Halfway check: at −0.5R send one HOLD/EXIT message from a pre-set rule. Must beat
   plain holding in backtest, else labelled "unproven".
 - Universe: EURUSD GBPUSD USDJPY USDCHF AUDUSD USDCAD NZDUSD EURGBP EURJPY GBPJPY.

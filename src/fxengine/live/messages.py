@@ -22,17 +22,25 @@ def why(c) -> str:
     return r if len(r) <= 58 else r[:55] + "..."
 
 
+def account_scale(c) -> float:
+    """Share of the £20-risk size the £2,500 account actually held (1.0 when the margin fits; 0.0 when not taken)."""
+    la, want = c.get("lots_account"), c.get("lots_for_20gbp_risk")
+    if la is None or not want:
+        return 1.0
+    return float(la) / float(want)
+
+
 def _size(c) -> str:
-    """Lots for the £2,500 account with NO leverage (position value never above the free cash); older records without it keep the old wording."""
+    """Lots for the £2,500 account at up to 1:30 leverage (margin must fit the free cash); older records without it keep the old wording."""
     la = c.get("lots_account")
     if la is None:
         return f"{c['lots_for_20gbp_risk']} lots (£20 risk)"
     if c.get("suspended"):
         return "NOT TAKEN: this strategy is on probation (live results clearly below zero). Published and scored anyway."
     if la <= 0:
-        return "NOT AFFORDABLE: no free cash in the £2,500 account (published and scored anyway)"
+        return "NOT AFFORDABLE: no free margin in the £2,500 account (published and scored anyway)"
     pl = c.get("per_lot_gbp") or 0
-    return f"{la} lots = £{la * pl:,.0f} (no leverage; £20-risk size was {c['lots_for_20gbp_risk']})"
+    return f"{la} lots = £{la * pl:,.0f} notional (1:30; £20-risk size was {c['lots_for_20gbp_risk']})"
 
 
 def new(c) -> str:
@@ -50,16 +58,18 @@ def triggered(c, fill) -> str:
 
 
 def halfway(c, advice, why_) -> str:
-    return (f"⚠️ HALFWAY · {c['pair']} {c['direction'].upper()} · -£{GBP_PER_R / 2:.0f}\n"
+    return (f"⚠️ HALFWAY · {c['pair']} {c['direction'].upper()} · -£{GBP_PER_R / 2 * account_scale(c):.0f}\n"
             f"Advice: {advice} (unproven) · {why_}")
 
 
 def resolved(c, reason, net_r) -> str:
-    gbp = net_r * GBP_PER_R
+    gbp = net_r * GBP_PER_R * account_scale(c)
     head = {"TARGET": "✅ TARGET HIT", "STOP": "❌ STOPPED OUT", "TIMEOUT": "⌛ TIME EXIT", "EXPIRED": "⌛ EXPIRED (never triggered)",
             "INVALIDATED": "🚫 INVALIDATED (never triggered)"}[reason]
     if reason in ("EXPIRED", "INVALIDATED"):
         return f"{head} · {c['pair']} {c['direction'].upper()}\nNo trade taken."
+    if account_scale(c) == 0:
+        return f"{head} · {c['pair']} {c['direction'].upper()} · {net_r:+.1f}R (not taken in the £2,500 account)\nHypothetical, after costs."
     return f"{head} · {c['pair']} {c['direction'].upper()} · {gbp:+.0f} GBP ({net_r:+.1f}R)\nHypothetical, after costs."
 
 

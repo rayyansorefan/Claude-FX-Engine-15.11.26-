@@ -57,7 +57,7 @@ ACCT: dict = {}                                            # run_id -> no-levera
 
 
 def set_acct(c, root) -> None:
-    """The £2,500 account with NO leverage, replayed over every published setup (past, open, waiting): lots held and the factor that turns the £20-risk result into the real one."""
+    """The £2,500 account at up to 1:30 leverage (margin must fit), replayed over every published setup (past, open, waiting): lots held and the factor that turns the £20-risk result into the real one."""
     global ACCT
     try:
         from ..live import account as ACC
@@ -75,7 +75,7 @@ def set_acct(c, root) -> None:
         rows = ACC.rows_from_db(c)
         ACCT = ACC.replay(rows, px)
         ends = {r["run_id"]: r["end"] for r in rows}
-        expo = sum(d["value"] for i, d in ACCT.items() if d["taken"] and ends.get(i) is None)
+        expo = sum(d["value"] for i, d in ACCT.items() if d["taken"] and ends.get(i) is None) / ACC.LEVERAGE
         real = sum(float(r["net_r"]) * ACC.RISK * ACCT[r["run_id"]]["scale"] for r in rows if r["end"] is not None and r["net_r"] is not None and ACCT[r["run_id"]]["taken"])
         META.update(exposure=expo, free=ACC.ACCOUNT + real - expo, balance=ACC.ACCOUNT + real, not_taken=sum(1 for d in ACCT.values() if not d["taken"]))
     except Exception:
@@ -480,8 +480,8 @@ def live_panel(lp):
     if len(lp["curve"]) > 5:
         curve = f"<div style='margin-top:10px'>{line_chart([('Live', '--s1', lp['curve'])], '£', pre='£', suf='', base=START)}</div>"
     foot = (f"Published {lp['n_pub']} · filled {lp['n_fill']} · closed {lp['wins'] + lp['losses']} · expired or invalidated without a trade {lp['n_nt']}. "
-            f"Hypothetical: sized to £{RISK:.0f} risk but never more than the account can hold (NO leverage), nothing was traded. "
-            + (f"In positions now £{META['exposure']:,.0f} of £{META['balance']:,.0f} (free £{META['free']:,.0f}); {META['not_taken']} setup(s) not taken for lack of cash. " if META.get("exposure") is not None else "")
+            f"Hypothetical: sized to £{RISK:.0f} risk but never more than the account can hold (up to 1:30 leverage), nothing was traded."
+            + (f"Margin in use £{META['exposure']:,.0f} of £{META['balance']:,.0f} (free margin £{META['free']:,.0f});{META['not_taken']} setup(s) not taken for lack of cash. " if META.get("exposure") is not None else "")
             + (f"Every published setup at £20 risk, whether or not the account could hold it: {lp['all_total']:+,.0f} GBP over {lp['all_n']} resolved ({lp['all_w']} won, {lp['all_l']} lost). " if lp.get("all_n") else "")
             + ("ACCOUNT VIEW UNAVAILABLE (price files missing): showing the plain £20-risk sizes, NOT capped to the £2,500. " if META.get("fallback") else "") + f"{e(lp['note'])}")
     return (f"<div class='card c12'><h3>Live profit &amp; loss · hypothetical, scored by the engine</h3><div class='kpis' style='margin:0 0 8px'>{html}</div>"
@@ -573,7 +573,7 @@ def trade_card(i, t, now):
         bar = (f"<div class='bar'><i style='left:{pe:.1f}%' class='en'></i><b style='left:{pct:.1f}%'></b></div>"
                f"<div class='barl'><span>STOP {px(t['pair'], t['stop'])}</span><span>price {px(t['pair'], t['price'])}</span><span>TARGET {px(t['pair'], t['target'])}</span></div>")
     nums = [("Entry", px(t["pair"], t["entry"]), f"{t['entry_kind']} order"), ("Stop", px(t["pair"], t["stop"]), f"{t['stop_pips']} pips · −£{RISK * t.get('scale', 1.0):.0f}"),
-            ("Target", px(t["pair"], t["target"]), f"+£{t['reward_gbp']:.0f} · 1:{t['rr']:.1f}"), (("Size", f"{t['lots']} lots", (usd_txt(t.get('usd')) + " · " if t.get('usd') else "") + f"risk £{RISK * t.get('scale', 1.0):.0f} · no leverage") if t.get("taken", True) else ("Size", "not taken", "no free cash in the £2,500 account")),
+            ("Target", px(t["pair"], t["target"]), f"+£{t['reward_gbp']:.0f} · 1:{t['rr']:.1f}"), (("Size", f"{t['lots']} lots", (usd_txt(t.get('usd')) + " · " if t.get('usd') else "") + f"risk £{RISK * t.get('scale', 1.0):.0f} · 1:30 leverage") if t.get("taken", True) else ("Size", "not taken", "no free margin in the £2,500 account")),
             (("Closed", f"{uk(t['resolved_at']):%d %b %H:%M}" if t["resolved_at"] else "—", st.lower()) if t["closed"] else ("Price now", "—" if t["price"] is None else px(t["pair"], t["price"]), "bid")), ("Filled at", "—" if t["fill"] is None else px(t["pair"], t["fill"]), "hypothetical")]
     nh = "".join(f"<div><small>{a}</small><b>{b}</b><span>{c2}</span></div>" for a, b, c2 in nums)
     why = "".join(f"<div>{e(x)}</div>" for x in t["reason"].split("\n")[:2] if x.strip())
@@ -936,7 +936,7 @@ def build(root="data/candles", out="dashboard/index.html", now=None, banner=""):
                   f"<div class='meta'><span class='st'>{e(c.get('state', 'PENDING'))}</span> {e(STRATS.get(c['type'], (c['type'],))[0])} · {c['tf']}</div>"
                   f"<div class='meta'>{e(str(c.get('reason', '')).split(chr(10))[0])}</div></div>{mini_chart(c, root)}"
                   f"<div class='mono'>entry {px(c['pair'], c['entry'])} ({c['entry_kind']})<br>stop {px(c['pair'], c['stop'])} <span class='muted'>({c['stop_pips']}p)</span><br>target {px(c['pair'], c['target'])}"
-                  f"<div class='meta'>{_cl(c)} lots{(' = ' + usd_txt(usd_notional(c['pair'], _cl(c), c['entry'], _ur))) if usd_notional(c['pair'], _cl(c), c['entry'], _ur) else ''} · risk £{RISK * scale_of(c['run_id']):.0f} · no leverage · reward £{RISK * rew / risk:.0f} (1:{rew / risk:.1f})<br>{left:.1f}h left · score {c['score']} · <span class='warnt'>UNPROVEN</span></div></div></div>")
+                  f"<div class='meta'>{_cl(c)} lots{(' = ' + usd_txt(usd_notional(c['pair'], _cl(c), c['entry'], _ur))) if usd_notional(c['pair'], _cl(c), c['entry'], _ur) else ''} · risk £{RISK * scale_of(c['run_id']):.0f} · 1:30 leverage · reward £{RISK * rew / risk:.0f} (1:{rew / risk:.1f})<br>{left:.1f}h left · score {c['score']} · <span class='warnt'>UNPROVEN</span></div></div></div>")
     if not cards:
         cards = "<p class='muted' style='padding:14px 0'><b style='color:var(--ink)'>No setups right now.</b> A valid outcome. The scan runs when the market is open.</p>"
     # live record table
