@@ -13,7 +13,21 @@
 **2026-11-16:** batch 3 (E6/E7) built + tested + pushed (68 tests). Ops runner (self-update + whitelisted jobs queued in ops/jobs.txt, results pushed to branch `vm-results`) built; Rayyan must run ONCE on the VM: `cd ~/fx && git pull && bash deploy/install_ops.sh` (adds a deploy key on GitHub). After that: queue jobs by editing ops/jobs.txt and pushing. VM finding: 3-year M5 download had never run on the VM (R0 saw no data) -> queue `history` then `r0` then `batch3`.
 **2026-11-16 night: Astra review (ASTRA_REVIEW_2026-11-16.md) implemented:** runner hardened (ids validated, quoted; jobs = systemd transient units with MemoryMax/nice/OOMScoreAdjust; unit-tracked kill; deploy pre-check + bad_remote; once-only notices; user-mode support + deploy/ops_migrate.sh, deploy/harden.sh for earlyoom/softdog/swappiness), tail reads + small row groups (loop/scan/dashboard), trials seeded, empty-research-window guard, FRED url fixed, phone chart layout, honest uptime/balance labels, serve backoff + 120s cache. 81 tests. NOT yet proven on the VM (it had not reported since the 19:42 reset). NEXT: confirm VM runs new runner; run `tests` job to prove jobs survive; then migrate_ops (root->owner) and re-queue history/r0/batch3.
 **Current phase:** 2 machinery DONE (no real-data results yet); Phase 1 data BLOCKED on cTrader keys (app status: 'Submitted')
-**Last updated:** 2026-11-27
+**Last updated:** 2026-12-01
+
+## Critical fix (2026-12-01, 08:10 UTC)
+Engine error blocked all new setups this morning: `ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter`. 
+
+**Root cause:** Calling `pd.Timestamp(value, tz="UTC")` on values that were already tz-aware Timestamps or datetimes with tzinfo set.
+
+**Solution:** Added `_utc()` helper function in loop.py and account.py that handles all three input types:
+1. Strings → parse with tz="UTC"
+2. tz-naive Timestamps → localize to UTC
+3. tz-aware Timestamps → pass through as-is
+
+Replaced all problematic pd.Timestamp() calls (5 locations across 2 files). Tests pass. Code deployed to engine branch.
+
+**Next:** Deploy to VM via update_vm.sh to resume live loop and new setups.
 
 ## Reinforcement fixes (2026-11-27)
 Merged two critical fixes to `src/fxengine/live/loop.py` and `src/fxengine/learn/reinforce.py`:
