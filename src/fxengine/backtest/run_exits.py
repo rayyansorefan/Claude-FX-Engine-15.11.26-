@@ -16,18 +16,42 @@ from ..features.indicators import prepare
 from ..research import split, stats, trials
 from . import run_m5 as M
 
-RULES = {                                  # name -> (kind, trigger R, parameter). Only ever TIGHTENS a stop; never closes at market.
+RULES = {                                  # name -> (kind, trigger R, parameter). Only ever TIGHTENS a stop; never closes at market. "stall": trigger = bars, parameter = stop in R.
     "A1_breakeven_at_0.75R": ("fixed", 0.75, 0.0), "A2_breakeven_at_1R": ("fixed", 1.0, 0.0), "A3_breakeven_at_1.5R": ("fixed", 1.5, 0.0),
     "B1_trail_0.5R_behind_peak": ("behind", 1.0, 0.5), "B2_trail_1R_behind_peak": ("behind", 1.0, 1.0), "B3_trail_1.5R_behind_peak": ("behind", 1.0, 1.5),
     "C1_keep_40pc_of_peak": ("share", 1.0, 0.4), "C2_keep_50pc_of_peak": ("share", 1.0, 0.5), "C3_keep_60pc_of_peak": ("share", 1.0, 0.6),
+    "D1_stall_3h_cut_to_0.5R": ("stall", 36, 0.5), "D2_stall_6h_cut_to_0.5R": ("stall", 72, 0.5),
 }
 BUFFER_R = 0.15                            # the protective stop is always at least this far behind the current price: no instant exits
+STALL_MFE_R = 0.2                          # a stalled trade has never reached this much profit
 FIVE = M.FIVE
 MODES = ("stressed", "measured")
 
 
+def _stall_hook(rule, arr, bars, stop_r):
+    ot, o, h, l, c, sp = arr
+    first = []
+
+    def hook(t, j):
+        if t.fill is None or not t.active:
+            return
+        if not first:
+            first.append(j)
+        if j - first[0] < bars or t.mfe >= STALL_MFE_R:
+            return
+        sign = 1 if t.s.direction == "long" else -1
+        new = t.fill - sign * stop_r * t.s.risk
+        new = min(new, c[j] - BUFFER_R * t.s.risk) if sign == 1 else max(new, c[j] + BUFFER_R * t.s.risk)
+        if (sign == 1 and new <= t.stop) or (sign == -1 and new >= t.stop):
+            return                                              # never loosens a stop
+        t.adjust(ot[j] + FIVE, stop=float(new), detail=f"rule {rule}")
+    return hook
+
+
 def exit_hook(rule, arr):
     kind, trigger, x = RULES[rule]
+    if kind == "stall":
+        return _stall_hook(rule, arr, int(trigger), x)
     ot, o, h, l, c, sp = arr
 
     def hook(t, j):
@@ -69,7 +93,7 @@ def run(frames, m5s, sigs, tf):
             for rule in RULES:
                 for k in MODES:
                     bo = base[k].outcome
-                    if base[k].fill is not None and bo is not None and bo.mfe_r < RULES[rule][1]:
+                    if RULES[rule][0] != "stall" and base[k].fill is not None and bo is not None and bo.mfe_r < RULES[rule][1]:
                         rec[f"{rule}_{k}"] = bo.net_r             # the rule never triggers on this path, so the result is identical (exact shortcut, ~3x faster)
                         continue
                     t = M.track_m5(s, arr, j0, M.COSTS[k], exit_hook(rule, arr))

@@ -118,3 +118,10 @@ Solution: test regime/session/HTF-alignment filters to concentrate edge (fewer s
 - Decision rule: stressed CI low > 0 versus unfiltered AND win rate improves.
 
 ### Registry: 3 trials (regime / session / htf_align). If all three fail: "cost and regime are the problem; strategy idea is not viable without higher timeframe or macro context." No further threshold-based tweaking tested.
+
+## Exit-rule test, stall rules D1-D2 (pre-registered 2026-12-01 BEFORE any result; requested by Rayyan: manage open trades and cut the ones that are going nowhere)
+- Motivation: the post-mortem finds most live losers were wrong from the start (never more than +0.4R ahead, docs/LEARNING.md H2). A trade still below +0.2R after a fixed time has stalled.
+- D1: if after 3 hours (36 M5 bars) the trade has never reached +0.2R, move its stop to 0.5R on the losing side of entry (never looser than the existing stop; the existing 0.15R buffer applies).
+- D2: same, after 6 hours (72 M5 bars).
+- Same test as the exit-rule test above: choose on the earlier half, validate on the later half, stressed and measured costs, cluster bootstrap, Bonferroni over all rules. Candidate only if the later-half CI low > 0 under both cost models.
+- Nothing closes at market. Live behaviour is unchanged. Shadow replay on live setups runs them automatically once the nightly job includes them.
