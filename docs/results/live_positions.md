@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-01 13:40 UTC)
+# Live positions (written 2026-12-01 13:50 UTC)
 
 Unfinished setups: 4
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised -0.18R, best so far +0.24R, worst -0.40R. Target is 2.17R away. Held 259 of 1920 five-minute bars (138h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised -0.18R, best so far +0.24R, worst -0.40R. Target is 2.17R away. Held 261 of 1920 five-minute bars (138h until the time limit).
 - EURJPY LONG asia_breakout [TRIGGERED] created 2026-12-01 08:00
-  FILLED at 174.33200. entry 174.31800 stop 174.06970 target 174.81460. Unrealised -0.52R, best so far +0.91R, worst -0.56R. Target is 2.46R away. Held 67 of 384 five-minute bars (26h until the time limit).
+  FILLED at 174.33200. entry 174.31800 stop 174.06970 target 174.81460. Unrealised -0.50R, best so far +0.91R, worst -0.69R. Target is 2.45R away. Held 69 of 384 five-minute bars (26h until the time limit).
 - AUDUSD LONG asia_breakout [TRIGGERED] created 2026-12-01 08:00
-  FILLED at 0.66474. entry 0.66459 stop 0.66315 target 0.66747. Unrealised -0.08R, best so far +0.97R, worst -0.38R. Target is 1.98R away. Held 67 of 384 five-minute bars (26h until the time limit).
+  FILLED at 0.66474. entry 0.66459 stop 0.66315 target 0.66747. Unrealised -0.06R, best so far +0.97R, worst -0.38R. Target is 1.96R away. Held 69 of 384 five-minute bars (26h until the time limit).
 - USDCAD SHORT asia_breakout [TRIGGERED] created 2026-12-01 08:00
-  FILLED at 1.42529. entry 1.42536 stop 1.42714 target 1.42180. Unrealised -0.46R, best so far +0.47R, worst -0.64R. Target is 2.42R away. Held 67 of 384 five-minute bars (26h until the time limit).
+  FILLED at 1.42529. entry 1.42536 stop 1.42714 target 1.42180. Unrealised -0.47R, best so far +0.47R, worst -0.66R. Target is 2.43R away. Held 69 of 384 five-minute bars (26h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
