@@ -5,8 +5,14 @@ import sys
 from pathlib import Path
 from datetime import datetime, timedelta
 import sqlite3
+from ..live.messages import account_scale
 
 REPO = Path(__file__).resolve().parents[2]
+
+
+def _gbp(rows) -> float:
+    """£ at the size the £2,500 account actually held: net R x £20 x the share of the £20-risk size held."""
+    return sum(r[1] * 20.0 * account_scale(json.loads(r[2]) if r[2] else {}) for r in rows)
 
 
 def live_performance(conn) -> dict:
@@ -14,7 +20,7 @@ def live_performance(conn) -> dict:
     today = str(datetime.utcnow().date())
 
     pub = conn.execute("SELECT COUNT(*) FROM setups WHERE day=?", (today,)).fetchone()[0]
-    rows = conn.execute("SELECT o.reason, o.net_r FROM outcomes o JOIN setups s USING(run_id) WHERE s.day=? AND o.reason IN ('TARGET','STOP','TIMEOUT')", (today,)).fetchall()
+    rows = conn.execute("SELECT o.reason, o.net_r, s.record FROM outcomes o JOIN setups s USING(run_id) WHERE s.day=? AND o.reason IN ('TARGET','STOP','TIMEOUT')", (today,)).fetchall()
 
     wins = sum(1 for r in rows if r[1] > 0)
     net = sum(r[1] for r in rows)
@@ -26,14 +32,14 @@ def live_performance(conn) -> dict:
         wins=wins,
         losses=len(rows) - wins,
         net_r=round(net, 2),
-        net_gbp=round(net * 20, 1),
+        net_gbp=round(_gbp(rows), 1),
         win_rate=round(wins / len(rows) * 100, 1) if rows else None,
     )
 
 
 def all_time_performance(conn) -> dict:
     """Cumulative live performance since engine started."""
-    rows = conn.execute("SELECT o.reason, o.net_r FROM outcomes o WHERE o.reason IN ('TARGET','STOP','TIMEOUT')").fetchall()
+    rows = conn.execute("SELECT o.reason, o.net_r, s.record FROM outcomes o LEFT JOIN setups s USING(run_id) WHERE o.reason IN ('TARGET','STOP','TIMEOUT')").fetchall()
 
     if not rows:
         return dict(trades=0, wins=0, losses=0, net_r=0, net_gbp=0, win_rate=None, by_strategy={})
@@ -56,7 +62,7 @@ def all_time_performance(conn) -> dict:
         wins=wins,
         losses=len(rows) - wins,
         net_r=round(net, 2),
-        net_gbp=round(net * 20, 1),
+        net_gbp=round(_gbp(rows), 1),
         win_rate=round(wins / len(rows) * 100, 1),
         by_strategy=by_strat_summary,
     )
@@ -99,14 +105,14 @@ def generate_report():
         "TODAY'S LIVE PERFORMANCE",
         f"  Published: {today_perf['published']}",
         f"  Resolved: {today_perf['resolved']} ({today_perf['wins']} wins, {today_perf['losses']} losses)",
-        f"  Net: {today_perf['net_r']:+.1f}R ({today_perf['net_gbp']:+.0f} GBP)",
+        f"  Net: {today_perf['net_r']:+.1f}R ({today_perf['net_gbp']:+.0f} GBP at the size the account held)",
         f"  Win rate: {today_perf['win_rate']}%" if today_perf['win_rate'] else "  Win rate: N/A",
         "",
         "CUMULATIVE (All Live Trades)",
         f"  Total trades: {all_perf['trades']}",
         f"  Wins: {all_perf['wins']} ({all_perf['win_rate']}%)",
         f"  Losses: {all_perf['losses']}",
-        f"  Net: {all_perf['net_r']:+.1f}R ({all_perf['net_gbp']:+.0f} GBP)",
+        f"  Net: {all_perf['net_r']:+.1f}R ({all_perf['net_gbp']:+.0f} GBP at the size the account held)",
         "",
         "BY STRATEGY",
     ]
