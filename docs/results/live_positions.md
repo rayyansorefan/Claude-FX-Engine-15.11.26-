@@ -1,11 +1,11 @@
-# Live positions (written 2026-12-01 00:55 UTC)
+# Live positions (written 2026-12-01 01:05 UTC)
 
 Unfinished setups: 2
 
 - AUDUSD SHORT asia_breakout [TRIGGERED] created 2026-11-30 09:00
-  FILLED at 0.66191. entry 0.66197 stop 0.66344 target 0.65904. Unrealised +0.48R, best so far +1.73R, worst -0.39R. Target is 1.48R away. Held 190 of 384 five-minute bars (16h until the time limit).
+  FILLED at 0.66191. entry 0.66197 stop 0.66344 target 0.65904. Unrealised +0.44R, best so far +1.73R, worst -0.39R. Target is 1.52R away. Held 192 of 384 five-minute bars (16h until the time limit).
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.05R, best so far +0.24R, worst -0.06R. Target is 1.94R away. Held 106 of 1920 five-minute bars (151h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.03R, best so far +0.24R, worst -0.06R. Target is 1.96R away. Held 108 of 1920 five-minute bars (151h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
