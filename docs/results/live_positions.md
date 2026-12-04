@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-04 13:45 UTC)
+# Live positions (written 2026-12-04 13:55 UTC)
 
 Unfinished setups: 4
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.68R, best so far +1.38R, worst -0.40R. Target is 1.31R away. Held 1124 of 1920 five-minute bars (66h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.85R, best so far +1.38R, worst -0.40R. Target is 1.14R away. Held 1126 of 1920 five-minute bars (66h until the time limit).
 - EURUSD SHORT E1_strength [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised -0.74R, best so far +0.66R, worst -0.98R. Target is 2.73R away. Held 404 of 576 five-minute bars (14h until the time limit).
+  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised -0.46R, best so far +0.66R, worst -0.98R. Target is 2.44R away. Held 406 of 576 five-minute bars (14h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.46R, best so far +0.70R, worst -0.60R. Target is 2.45R away. Held 404 of 1920 five-minute bars (126h until the time limit).
+  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.25R, best so far +0.70R, worst -0.60R. Target is 2.24R away. Held 406 of 1920 five-minute bars (126h until the time limit).
 - USDCHF LONG E1_strength [TRIGGERED] created 2026-12-04 12:00
-  FILLED at 0.85347. entry 0.85331 stop 0.84828 target 0.86336. Unrealised -0.70R, best so far +0.14R, worst -0.89R. Target is 2.67R away. Held 20 of 576 five-minute bars (46h until the time limit).
+  FILLED at 0.85347. entry 0.85331 stop 0.84828 target 0.86336. Unrealised -0.41R, best so far +0.14R, worst -0.89R. Target is 2.37R away. Held 22 of 576 five-minute bars (46h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
