@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-04 01:30 UTC)
+# Live positions (written 2026-12-04 01:45 UTC)
 
 Unfinished setups: 5
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.84R, best so far +0.95R, worst -0.40R. Target is 1.15R away. Held 977 of 1920 five-minute bars (79h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.78R, best so far +0.95R, worst -0.40R. Target is 1.21R away. Held 980 of 1920 five-minute bars (78h until the time limit).
 - USDCHF LONG E1_strength [TRIGGERED] created 2026-12-02 12:00
-  FILLED at 0.84873. entry 0.84859 stop 0.84383 target 0.85811. Unrealised +0.89R, best so far +0.98R, worst -0.34R. Target is 1.08R away. Held 447 of 576 five-minute bars (11h until the time limit).
+  FILLED at 0.84873. entry 0.84859 stop 0.84383 target 0.85811. Unrealised +0.83R, best so far +0.98R, worst -0.34R. Target is 1.14R away. Held 450 of 576 five-minute bars (10h until the time limit).
 - EURUSD SHORT E1_strength [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised +0.21R, best so far +0.32R, worst -0.54R. Target is 1.77R away. Held 257 of 576 five-minute bars (27h until the time limit).
+  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised +0.15R, best so far +0.32R, worst -0.54R. Target is 1.84R away. Held 260 of 576 five-minute bars (26h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised +0.12R, best so far +0.23R, worst -0.29R. Target is 1.88R away. Held 257 of 1920 five-minute bars (139h until the time limit).
+  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised +0.09R, best so far +0.23R, worst -0.29R. Target is 1.90R away. Held 260 of 1920 five-minute bars (138h until the time limit).
 - EURJPY SHORT asia_breakout [TRIGGERED] created 2026-12-03 09:00
-  FILLED at 173.85500. entry 173.86500 stop 174.17599 target 173.24301. Unrealised -0.49R, best so far +1.31R, worst -0.90R. Target is 2.46R away. Held 197 of 384 five-minute bars (16h until the time limit).
+  FILLED at 173.85500. entry 173.86500 stop 174.17599 target 173.24301. Unrealised -0.64R, best so far +1.31R, worst -0.90R. Target is 2.61R away. Held 200 of 384 five-minute bars (15h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
