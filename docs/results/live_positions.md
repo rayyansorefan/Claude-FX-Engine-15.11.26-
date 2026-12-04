@@ -1,24 +1,21 @@
-# Live positions (written 2026-12-04 13:20 UTC)
+# Live positions (written 2026-12-04 13:35 UTC)
 
-Unfinished setups: 7
+Unfinished setups: 4
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +1.28R, best so far +1.38R, worst -0.40R. Target is 0.70R away. Held 1119 of 1920 five-minute bars (67h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.68R, best so far +1.38R, worst -0.40R. Target is 1.31R away. Held 1122 of 1920 five-minute bars (66h until the time limit).
 - EURUSD SHORT E1_strength [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised +0.39R, best so far +0.66R, worst -0.54R. Target is 1.60R away. Held 399 of 576 five-minute bars (15h until the time limit).
+  FILLED at 1.08178. entry 1.08184 stop 1.08612 target 1.07328. Unrealised -0.87R, best so far +0.66R, worst -0.91R. Target is 2.86R away. Held 402 of 576 five-minute bars (14h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised +0.26R, best so far +0.70R, worst -0.29R. Target is 1.73R away. Held 399 of 1920 five-minute bars (127h until the time limit).
-- USDJPY LONG trend_pullback [TRIGGERED] created 2026-12-04 08:00
-  FILLED at 160.95000. entry 160.94400 stop 160.71818 target 161.39564. Unrealised +0.40R, best so far +0.93R, worst -0.12R. Target is 1.57R away. Held 63 of 384 five-minute bars (27h until the time limit).
-- USDCAD LONG asia_breakout [TRIGGERED] created 2026-12-04 10:00
-  FILLED at 1.42856. entry 1.42837 stop 1.42641 target 1.43229. Unrealised -0.66R, best so far +0.09R, worst -1.05R. Target is 2.57R away. Held 39 of 384 five-minute bars (29h until the time limit).
-- EURJPY SHORT trend_pullback [PUBLISHED] created 2026-12-04 11:00
-  not filled yet. entry 173.76700 stop 174.11995 target 173.06109. Expires in 1.7h. Price is +0.52R from entry (positive = entry still ahead).
+  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.48R, best so far +0.70R, worst -0.51R. Target is 2.47R away. Held 402 of 1920 five-minute bars (126h until the time limit).
 - USDCHF LONG E1_strength [TRIGGERED] created 2026-12-04 12:00
-  FILLED at 0.85347. entry 0.85331 stop 0.84828 target 0.86336. Unrealised +0.07R, best so far +0.14R, worst -0.05R. Target is 1.90R away. Held 15 of 576 five-minute bars (47h until the time limit).
+  FILLED at 0.85347. entry 0.85331 stop 0.84828 target 0.86336. Unrealised -0.84R, best so far +0.14R, worst -0.87R. Target is 2.81R away. Held 18 of 576 five-minute bars (46h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
+- USDJPY trend_pullback: STOP -1.08R at 2026-12-04 13:35 · best +0.93R, worst -2.38R · STALLED
+- EURJPY trend_pullback: INVALIDATED +0.00R at 2026-12-04 13:35 · best +0.00R, worst -0.00R
+- USDCAD asia_breakout: STOP -1.16R at 2026-12-04 13:30 · best +0.09R, worst -1.26R · WRONG_WAY
 - USDCHF E1_strength: TIMEOUT +0.95R at 2026-12-04 12:15 · best +1.20R, worst -0.34R
 - EURGBP asia_breakout: STOP -1.45R at 2026-12-04 11:05 · best +0.66R, worst -1.34R · STALLED
 - EURJPY asia_breakout: STOP -1.08R at 2026-12-04 02:05 · best +1.31R, worst -1.04R · GAVE_BACK
@@ -31,6 +28,3 @@ Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it l
 - GBPJPY asia_breakout: TARGET +1.90R at 2026-12-02 10:05 · best +2.04R, worst -0.17R
 - AUDUSD asia_breakout: STOP -1.19R at 2026-12-01 15:10 · best +0.97R, worst -1.35R · STALLED
 - USDCAD asia_breakout: STOP -1.11R at 2026-12-01 15:10 · best +0.75R, worst -1.37R · STALLED
-- EURJPY asia_breakout: STOP -1.11R at 2026-12-01 14:55 · best +0.91R, worst -1.08R · STALLED
-- GBPJPY asia_breakout: STOP -1.13R at 2026-12-01 13:40 · best +1.02R, worst -1.17R · GAVE_BACK
-- GBPUSD asia_breakout: STOP -1.18R at 2026-12-01 13:05 · best +1.23R, worst -1.48R · GAVE_BACK
