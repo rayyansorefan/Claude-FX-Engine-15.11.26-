@@ -1,13 +1,19 @@
-# Live positions (written 2026-12-09 07:50 UTC)
+# Live positions (written 2026-12-09 08:00 UTC)
 
-Unfinished setups: 3
+Unfinished setups: 6
 
 - NZDUSD SHORT E2_donchian [TRIGGERED] created 2026-11-30 16:00
-  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.16R, best so far +1.38R, worst -0.40R. Target is 1.83R away. Held 1917 of 1920 five-minute bars (0h until the time limit).
+  FILLED at 0.54307. entry 0.54313 stop 0.54811 target 0.53317. Unrealised +0.21R, best so far +1.38R, worst -0.40R. Target is 1.78R away. Held 1919 of 1920 five-minute bars (0h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.74R, best so far +0.70R, worst -0.79R. Target is 2.73R away. Held 1197 of 1920 five-minute bars (60h until the time limit).
+  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.73R, best so far +0.70R, worst -0.80R. Target is 2.73R away. Held 1199 of 1920 five-minute bars (60h until the time limit).
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised -0.01R, best so far +0.10R, worst -0.29R. Target is 1.98R away. Held 237 of 1920 five-minute bars (140h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +0.02R, best so far +0.10R, worst -0.29R. Target is 1.95R away. Held 239 of 1920 five-minute bars (140h until the time limit).
+- EURJPY LONG asia_breakout [PUBLISHED] created 2026-12-09 08:00
+  not filled yet. entry 175.12600 stop 174.89904 target 175.57993. Expires in 4.0h. Price is +0.00R from entry (positive = entry still ahead).
+- GBPJPY LONG asia_breakout [PUBLISHED] created 2026-12-09 08:00
+  not filled yet. entry 209.97100 stop 209.67459 target 210.56381. Expires in 4.0h. Price is +0.00R from entry (positive = entry still ahead).
+- EURGBP SHORT asia_breakout [PUBLISHED] created 2026-12-09 08:00
+  not filled yet. entry 0.83405 stop 0.83471 target 0.83274. Expires in 4.0h. Price is -0.00R from entry (positive = entry still ahead).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
