@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-09 08:25 UTC)
+# Live positions (written 2026-12-09 08:35 UTC)
 
 Unfinished setups: 5
 
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-03 04:00
-  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.76R, best so far +0.70R, worst -0.81R. Target is 2.75R away. Held 1204 of 1920 five-minute bars (60h until the time limit).
+  FILLED at 1.29700. entry 1.29706 stop 1.30443 target 1.28231. Unrealised -0.77R, best so far +0.70R, worst -0.81R. Target is 2.77R away. Held 1206 of 1920 five-minute bars (60h until the time limit).
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised -0.09R, best so far +0.10R, worst -0.29R. Target is 2.06R away. Held 244 of 1920 five-minute bars (140h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised -0.06R, best so far +0.10R, worst -0.29R. Target is 2.03R away. Held 246 of 1920 five-minute bars (140h until the time limit).
 - EURJPY LONG asia_breakout [TRIGGERED] created 2026-12-09 08:00
-  FILLED at 175.15000. entry 175.12600 stop 174.89904 target 175.57993. Unrealised -0.67R, best so far +0.00R, worst -0.72R. Target is 2.57R away. Held 4 of 384 five-minute bars (32h until the time limit).
+  FILLED at 175.15000. entry 175.12600 stop 174.89904 target 175.57993. Unrealised -0.27R, best so far +0.00R, worst -0.72R. Target is 2.17R away. Held 6 of 384 five-minute bars (32h until the time limit).
 - GBPJPY LONG asia_breakout [TRIGGERED] created 2026-12-09 08:00
-  FILLED at 209.99900. entry 209.97100 stop 209.67459 target 210.56381. Unrealised -0.49R, best so far +0.00R, worst -0.52R. Target is 2.40R away. Held 4 of 384 five-minute bars (32h until the time limit).
+  FILLED at 209.99900. entry 209.97100 stop 209.67459 target 210.56381. Unrealised -0.13R, best so far +0.00R, worst -0.60R. Target is 2.04R away. Held 6 of 384 five-minute bars (32h until the time limit).
 - EURGBP SHORT asia_breakout [TRIGGERED] created 2026-12-09 08:00
-  FILLED at 0.83398. entry 0.83405 stop 0.83471 target 0.83274. Unrealised +0.15R, best so far +0.14R, worst -0.58R. Target is 1.73R away. Held 4 of 384 five-minute bars (32h until the time limit).
+  FILLED at 0.83398. entry 0.83405 stop 0.83471 target 0.83274. Unrealised +0.17R, best so far +0.14R, worst -0.58R. Target is 1.71R away. Held 6 of 384 five-minute bars (32h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
