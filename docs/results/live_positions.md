@@ -1,11 +1,11 @@
-# Live positions (written 2026-12-10 16:45 UTC)
+# Live positions (written 2026-12-10 17:00 UTC)
 
 Unfinished setups: 2
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +0.91R, best so far +1.25R, worst -0.68R. Target is 1.06R away. Held 632 of 1920 five-minute bars (107h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +0.92R, best so far +1.25R, worst -0.68R. Target is 1.05R away. Held 635 of 1920 five-minute bars (107h until the time limit).
 - EURGBP SHORT asia_breakout [TRIGGERED] created 2026-12-10 08:00
-  FILLED at 0.83409. entry 0.83416 stop 0.83490 target 0.83269. Unrealised +0.15R, best so far +1.38R, worst -0.96R. Target is 1.74R away. Held 104 of 384 five-minute bars (23h until the time limit).
+  FILLED at 0.83409. entry 0.83416 stop 0.83490 target 0.83269. Unrealised -0.11R, best so far +1.38R, worst -0.96R. Target is 2.00R away. Held 107 of 384 five-minute bars (23h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
