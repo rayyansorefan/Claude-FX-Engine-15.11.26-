@@ -1,18 +1,17 @@
-# Live positions (written 2026-12-10 14:35 UTC)
+# Live positions (written 2026-12-10 14:45 UTC)
 
-Unfinished setups: 4
+Unfinished setups: 3
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +0.86R, best so far +0.87R, worst -0.68R. Target is 1.11R away. Held 606 of 1920 five-minute bars (110h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +0.94R, best so far +1.04R, worst -0.68R. Target is 1.02R away. Held 608 of 1920 five-minute bars (109h until the time limit).
 - EURJPY SHORT asia_breakout [TRIGGERED] created 2026-12-10 08:00
-  FILLED at 175.00300. entry 175.01300 stop 175.29961 target 174.43979. Unrealised +1.01R, best so far +1.17R, worst -1.00R. Target is 0.95R away. Held 78 of 384 five-minute bars (26h until the time limit).
+  FILLED at 175.00300. entry 175.01300 stop 175.29961 target 174.43979. Unrealised +1.32R, best so far +1.43R, worst -1.00R. Target is 0.65R away. Held 80 of 384 five-minute bars (25h until the time limit).
 - EURGBP SHORT asia_breakout [TRIGGERED] created 2026-12-10 08:00
-  FILLED at 0.83409. entry 0.83416 stop 0.83490 target 0.83269. Unrealised -0.04R, best so far +1.11R, worst -0.96R. Target is 1.93R away. Held 78 of 384 five-minute bars (26h until the time limit).
-- USDJPY LONG trend_pullback [TRIGGERED] created 2026-12-10 08:00
-  FILLED at 161.11800. entry 161.11200 stop 160.82724 target 161.68152. Unrealised +1.29R, best so far +1.37R, worst -0.58R. Target is 0.69R away. Held 75 of 384 five-minute bars (26h until the time limit).
+  FILLED at 0.83409. entry 0.83416 stop 0.83490 target 0.83269. Unrealised +0.24R, best so far +1.11R, worst -0.96R. Target is 1.65R away. Held 80 of 384 five-minute bars (25h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
+- USDJPY trend_pullback: TARGET +1.95R at 2026-12-10 14:40 · best +1.99R, worst -0.58R
 - GBPUSD asia_breakout: TARGET +1.94R at 2026-12-10 14:35 · best +2.36R, worst -0.95R
 - NZDUSD asia_breakout: STOP -1.11R at 2026-12-10 13:35 · best +0.47R, worst -1.14R · WRONG_WAY
 - GBPUSD range_reversion: TARGET +1.61R at 2026-12-09 19:05 · best +2.76R, worst -0.81R
@@ -27,4 +26,3 @@ Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it l
 - AUDUSD asia_breakout: STOP -1.19R at 2026-12-08 15:20 · best +0.00R, worst -1.22R · WRONG_WAY
 - USDJPY asia_breakout: STOP -1.09R at 2026-12-08 15:05 · best +1.44R, worst -1.09R · GAVE_BACK
 - USDCHF E1_strength: TIMEOUT +0.40R at 2026-12-08 12:15 · best +0.47R, worst -0.89R
-- GBPJPY asia_breakout: STOP -1.07R at 2026-12-08 10:30 · best +1.08R, worst -1.02R · GAVE_BACK
