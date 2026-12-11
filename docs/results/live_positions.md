@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-11 21:10 UTC)
+# Live positions (written 2026-12-11 21:20 UTC)
 
 Unfinished setups: 4
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.04R, best so far +1.55R, worst -0.68R. Target is 0.92R away. Held 973 of 1920 five-minute bars (79h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.01R, best so far +1.55R, worst -0.68R. Target is 0.96R away. Held 975 of 1920 five-minute bars (79h until the time limit).
 - AUDUSD SHORT E2_donchian [TRIGGERED] created 2026-12-11 04:00
-  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.43R, best so far +0.03R, worst -0.64R. Target is 2.43R away. Held 205 of 1920 five-minute bars (143h until the time limit).
+  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.46R, best so far +0.03R, worst -0.64R. Target is 2.45R away. Held 207 of 1920 five-minute bars (143h until the time limit).
 - USDJPY SHORT asia_breakout [TRIGGERED] created 2026-12-11 08:00
-  FILLED at 161.22900. entry 161.23500 stop 161.50962 target 160.68576. Unrealised -0.60R, best so far +0.95R, worst -0.74R. Target is 2.58R away. Held 157 of 384 five-minute bars (19h until the time limit).
+  FILLED at 161.22900. entry 161.23500 stop 161.50962 target 160.68576. Unrealised -0.56R, best so far +0.95R, worst -0.74R. Target is 2.54R away. Held 159 of 384 five-minute bars (19h until the time limit).
 - NZDUSD LONG asia_breakout [TRIGGERED] created 2026-12-11 08:00
-  FILLED at 0.53843. entry 0.53823 stop 0.53656 target 0.54157. Unrealised -0.11R, best so far +1.19R, worst -0.90R. Target is 1.99R away. Held 157 of 384 five-minute bars (19h until the time limit).
+  FILLED at 0.53843. entry 0.53823 stop 0.53656 target 0.54157. Unrealised -0.05R, best so far +1.19R, worst -0.90R. Target is 1.93R away. Held 159 of 384 five-minute bars (19h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
