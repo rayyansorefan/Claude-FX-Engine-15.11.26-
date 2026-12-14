@@ -1,13 +1,13 @@
-# Live positions (written 2026-12-14 04:30 UTC)
+# Live positions (written 2026-12-14 04:40 UTC)
 
 Unfinished setups: 3
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.05R, best so far +1.55R, worst -0.68R. Target is 0.92R away. Held 1060 of 1920 five-minute bars (72h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.08R, best so far +1.55R, worst -0.68R. Target is 0.89R away. Held 1062 of 1920 five-minute bars (72h until the time limit).
 - AUDUSD SHORT E2_donchian [TRIGGERED] created 2026-12-11 04:00
-  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.32R, best so far +0.03R, worst -0.64R. Target is 2.31R away. Held 293 of 1920 five-minute bars (136h until the time limit).
+  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.30R, best so far +0.03R, worst -0.64R. Target is 2.29R away. Held 295 of 1920 five-minute bars (135h until the time limit).
 - NZDUSD LONG asia_breakout [TRIGGERED] created 2026-12-11 08:00
-  FILLED at 0.53843. entry 0.53823 stop 0.53656 target 0.54157. Unrealised -0.46R, best so far +1.19R, worst -0.90R. Target is 2.34R away. Held 245 of 384 five-minute bars (12h until the time limit).
+  FILLED at 0.53843. entry 0.53823 stop 0.53656 target 0.54157. Unrealised -0.38R, best so far +1.19R, worst -0.90R. Target is 2.26R away. Held 247 of 384 five-minute bars (11h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
