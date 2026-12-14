@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-14 08:45 UTC)
+# Live positions (written 2026-12-14 08:55 UTC)
 
 Unfinished setups: 5
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-08 12:00
-  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.23R, best so far +1.55R, worst -0.68R. Target is 0.74R away. Held 1111 of 1920 five-minute bars (67h until the time limit).
+  FILLED at 0.85577. entry 0.85555 stop 0.84865 target 0.86934. Unrealised +1.25R, best so far +1.55R, worst -0.68R. Target is 0.71R away. Held 1113 of 1920 five-minute bars (67h until the time limit).
 - AUDUSD SHORT E2_donchian [TRIGGERED] created 2026-12-11 04:00
-  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.13R, best so far +0.03R, worst -0.64R. Target is 2.13R away. Held 344 of 1920 five-minute bars (131h until the time limit).
+  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised -0.14R, best so far +0.03R, worst -0.64R. Target is 2.13R away. Held 346 of 1920 five-minute bars (131h until the time limit).
 - USDJPY LONG asia_breakout [TRIGGERED] created 2026-12-14 08:00
-  FILLED at 161.66700. entry 161.65600 stop 161.46638 target 162.03525. Unrealised +0.61R, best so far +0.70R, worst -0.14R. Target is 1.33R away. Held 8 of 384 five-minute bars (31h until the time limit).
+  FILLED at 161.66700. entry 161.65600 stop 161.46638 target 162.03525. Unrealised +0.62R, best so far +0.71R, worst -0.14R. Target is 1.33R away. Held 10 of 384 five-minute bars (31h until the time limit).
 - USDCAD LONG trend_pullback [TRIGGERED] created 2026-12-14 08:00
-  FILLED at 1.43943. entry 1.43936 stop 1.43658 target 1.44491. Unrealised -0.12R, best so far +0.23R, worst -0.27R. Target is 2.09R away. Held 8 of 384 five-minute bars (31h until the time limit).
+  FILLED at 1.43943. entry 1.43936 stop 1.43658 target 1.44491. Unrealised -0.10R, best so far +0.23R, worst -0.27R. Target is 2.07R away. Held 10 of 384 five-minute bars (31h until the time limit).
 - EURUSD SHORT trend_pullback [TRIGGERED] created 2026-12-14 08:00
-  FILLED at 1.07656. entry 1.07662 stop 1.07941 target 1.07105. Unrealised -0.06R, best so far +0.07R, worst -0.37R. Target is 2.04R away. Held 8 of 384 five-minute bars (31h until the time limit).
+  FILLED at 1.07656. entry 1.07662 stop 1.07941 target 1.07105. Unrealised +0.06R, best so far +0.07R, worst -0.37R. Target is 1.91R away. Held 10 of 384 five-minute bars (31h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
