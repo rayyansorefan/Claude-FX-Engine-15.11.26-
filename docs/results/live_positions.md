@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-17 21:35 UTC)
+# Live positions (written 2026-12-17 21:45 UTC)
 
 Unfinished setups: 4
 
 - AUDUSD SHORT E2_donchian [TRIGGERED] created 2026-12-11 04:00
-  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised +0.50R, best so far +1.42R, worst -0.64R. Target is 1.49R away. Held 1362 of 1920 five-minute bars (46h until the time limit).
+  FILLED at 0.64895. entry 0.64901 stop 0.65698 target 0.63307. Unrealised +0.51R, best so far +1.42R, worst -0.64R. Target is 1.49R away. Held 1364 of 1920 five-minute bars (46h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-14 08:00
-  FILLED at 1.28902. entry 1.28908 stop 1.29806 target 1.27111. Unrealised +1.10R, best so far +1.95R, worst -0.17R. Target is 0.90R away. Held 1026 of 1920 five-minute bars (74h until the time limit).
+  FILLED at 1.28902. entry 1.28908 stop 1.29806 target 1.27111. Unrealised +1.10R, best so far +1.95R, worst -0.17R. Target is 0.89R away. Held 1028 of 1920 five-minute bars (74h until the time limit).
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.39R, best so far +0.51R, worst -0.46R. Target is 2.36R away. Held 497 of 1920 five-minute bars (119h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.38R, best so far +0.51R, worst -0.46R. Target is 2.36R away. Held 499 of 1920 five-minute bars (118h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.38R, best so far +1.25R, worst -0.11R. Target is 1.61R away. Held 450 of 1920 five-minute bars (122h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.41R, best so far +1.25R, worst -0.11R. Target is 1.59R away. Held 452 of 1920 five-minute bars (122h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
