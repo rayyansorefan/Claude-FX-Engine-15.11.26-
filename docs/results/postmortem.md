@@ -1,46 +1,46 @@
 # Live post-mortem (written by code; nothing here changes a trade)
 
-Finished live trades: 115 (46 won, 69 lost). Average win +1.59R, average loss -1.10R.
+Finished live trades: 118 (46 won, 72 lost). Average win +1.59R, average loss -1.10R.
 
 ## What the losses have in common
-- wrong from the start (never more than +0.4R ahead): 36
+- wrong from the start (never more than +0.4R ahead): 38
 - faded (was +1.0R or better, then lost): 17
 - timed out: 4
-- other: 12; path unknown: 0
+- other: 13; path unknown: 0
 
 ## Conditions compared, all strategies pooled
 
 | condition | pass: n / win / mean | fail: n / win / mean | difference (range) | verdict |
 |---|---|---|---|---|
-| vol_not_low | 71 / 37% / -0.14R | 44 / 45% / +0.16R | -0.30R [-1.17, +0.57] | no separation |
-| vol_not_high | 90 / 43% / +0.07R | 25 / 28% / -0.35R | +0.42R [-0.45, +1.29] | no separation |
-| vol_mid | 56 / 43% / +0.02R | 59 / 37% / -0.06R | +0.09R [-0.74, +0.91] | no separation |
-| trend_with_pos | 69 / 41% / -0.02R | 46 / 39% / -0.03R | +0.01R [-0.84, +0.87] | no separation |
-| trend_with_strong | 56 / 38% / -0.10R | 59 / 42% / +0.05R | -0.16R [-0.98, +0.66] | no separation |
-| not_extended | 55 / 42% / +0.07R | 60 / 38% / -0.11R | +0.18R [-0.64, +1.01] | no separation |
-| near_ema20 | 31 / 39% / +0.07R | 84 / 40% / -0.06R | +0.12R [-0.84, +1.09] | no separation |
-| htf_with | 70 / 40% / -0.03R | 45 / 40% / -0.01R | -0.03R [-0.89, +0.84] | no separation |
-| htf_not_against | 70 / 40% / -0.03R | 45 / 40% / -0.01R | -0.03R [-0.89, +0.84] | no separation |
-| london_ny_hours | 93 / 40% / -0.03R | 22 / 41% / +0.03R | -0.06R [-1.06, +0.93] | no separation |
-| not_friday | 95 / 44% / +0.10R | 20 / 20% / -0.61R | +0.71R [-0.16, +1.57] | no separation |
-| not_monday | 95 / 38% / -0.05R | 20 / 50% / +0.11R | -0.16R [-1.23, +0.91] | no separation |
+| vol_not_low | 74 / 35% / -0.18R | 44 / 45% / +0.16R | -0.34R [-1.20, +0.52] | no separation |
+| vol_not_high | 93 / 42% / +0.03R | 25 / 28% / -0.35R | +0.38R [-0.48, +1.25] | no separation |
+| vol_mid | 59 / 41% / -0.04R | 59 / 37% / -0.06R | +0.03R [-0.78, +0.84] | no separation |
+| trend_with_pos | 70 / 40% / -0.03R | 48 / 38% / -0.08R | +0.04R [-0.79, +0.88] | no separation |
+| trend_with_strong | 56 / 38% / -0.10R | 62 / 40% / -0.00R | -0.10R [-0.91, +0.71] | no separation |
+| not_extended | 58 / 40% / +0.01R | 60 / 38% / -0.11R | +0.12R [-0.69, +0.93] | no separation |
+| near_ema20 | 32 / 38% / +0.03R | 86 / 40% / -0.08R | +0.11R [-0.83, +1.06] | no separation |
+| htf_with | 71 / 39% / -0.05R | 47 / 38% / -0.05R | +0.00R [-0.84, +0.85] | no separation |
+| htf_not_against | 71 / 39% / -0.05R | 47 / 38% / -0.05R | +0.00R [-0.84, +0.85] | no separation |
+| london_ny_hours | 96 / 39% / -0.07R | 22 / 41% / +0.03R | -0.10R [-1.09, +0.89] | no separation |
+| not_friday | 98 / 43% / +0.06R | 20 / 20% / -0.61R | +0.67R [-0.19, +1.53] | no separation |
+| not_monday | 98 / 37% / -0.08R | 20 / 50% / +0.11R | -0.19R [-1.26, +0.88] | no separation |
 
-## asia_breakout: 73 trades
+## asia_breakout: 76 trades
 
 | condition | pass: n / win / mean | fail: n / win / mean | difference (range) | verdict |
 |---|---|---|---|---|
-| vol_not_low | 41 / 29% / -0.30R | 32 / 56% / +0.54R | -0.84R [-1.94, +0.27] | no separation |
-| vol_not_high | 58 / 45% / +0.17R | 15 / 27% / -0.31R | +0.48R [-0.81, +1.76] | no separation |
-| vol_mid | 33 / 39% / +0.02R | 40 / 42% / +0.11R | -0.09R [-1.22, +1.04] | no separation |
-| trend_with_pos | 32 / 41% / +0.08R | 41 / 41% / +0.05R | +0.03R [-1.10, +1.16] | no separation |
-| trend_with_strong | 20 / 35% / -0.08R | 53 / 43% / +0.12R | -0.21R [-1.47, +1.05] | no separation |
-| not_extended | 30 / 47% / +0.26R | 43 / 37% / -0.07R | +0.32R [-0.82, +1.47] | no separation |
-| near_ema20 | 12 / 58% / +0.62R | 61 / 38% / -0.04R | +0.66R [-0.87, +2.20] | no separation |
-| htf_with | 33 / 39% / +0.04R | 40 / 42% / +0.09R | -0.05R [-1.17, +1.08] | no separation |
-| htf_not_against | 33 / 39% / +0.04R | 40 / 42% / +0.09R | -0.05R [-1.17, +1.08] | no separation |
-| london_ny_hours | 67 / 39% / -0.00R | 6 / 67% / +0.87R | n/a | too few |
-| not_friday | 62 / 45% / +0.20R | 11 / 18% / -0.66R | +0.85R [-0.51, +2.21] | no separation |
-| not_monday | 59 / 42% / +0.11R | 14 / 36% / -0.13R | +0.25R [-1.12, +1.61] | no separation |
+| vol_not_low | 44 / 27% / -0.36R | 32 / 56% / +0.54R | -0.89R [-1.97, +0.18] | no separation |
+| vol_not_high | 61 / 43% / +0.10R | 15 / 27% / -0.31R | +0.41R [-0.86, +1.69] | no separation |
+| vol_mid | 36 / 36% / -0.08R | 40 / 42% / +0.11R | -0.18R [-1.28, +0.91] | no separation |
+| trend_with_pos | 33 / 39% / +0.05R | 43 / 40% / -0.00R | +0.05R [-1.06, +1.15] | no separation |
+| trend_with_strong | 20 / 35% / -0.08R | 56 / 41% / +0.06R | -0.14R [-1.39, +1.11] | no separation |
+| not_extended | 33 / 42% / +0.13R | 43 / 37% / -0.07R | +0.20R [-0.91, +1.30] | no separation |
+| near_ema20 | 13 / 54% / +0.48R | 63 / 37% / -0.08R | +0.56R [-0.94, +2.05] | no separation |
+| htf_with | 34 / 38% / +0.01R | 42 / 40% / +0.03R | -0.02R [-1.12, +1.08] | no separation |
+| htf_not_against | 34 / 38% / +0.01R | 42 / 40% / +0.03R | -0.02R [-1.12, +1.08] | no separation |
+| london_ny_hours | 70 / 37% / -0.05R | 6 / 67% / +0.87R | n/a | too few |
+| not_friday | 65 / 43% / +0.13R | 11 / 18% / -0.66R | +0.79R [-0.56, +2.14] | no separation |
+| not_monday | 62 / 40% / +0.05R | 14 / 36% / -0.13R | +0.18R [-1.17, +1.54] | no separation |
 
 ## trend_pullback: 23 trades
 
