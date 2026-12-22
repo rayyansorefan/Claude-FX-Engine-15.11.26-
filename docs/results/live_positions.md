@@ -1,13 +1,13 @@
-# Live positions (written 2026-12-22 07:25 UTC)
+# Live positions (written 2026-12-22 07:35 UTC)
 
 Unfinished setups: 3
 
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-14 08:00
-  FILLED at 1.28902. entry 1.28908 stop 1.29806 target 1.27111. Unrealised +1.56R, best so far +1.95R, worst -0.17R. Target is 0.43R away. Held 1716 of 1920 five-minute bars (17h until the time limit).
+  FILLED at 1.28902. entry 1.28908 stop 1.29806 target 1.27111. Unrealised +1.57R, best so far +1.95R, worst -0.17R. Target is 0.42R away. Held 1718 of 1920 five-minute bars (17h until the time limit).
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.41R, best so far +0.51R, worst -0.68R. Target is 2.39R away. Held 1187 of 1920 five-minute bars (61h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.40R, best so far +0.51R, worst -0.68R. Target is 2.38R away. Held 1189 of 1920 five-minute bars (61h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.85R, best so far +1.25R, worst -0.11R. Target is 1.14R away. Held 1142 of 1920 five-minute bars (65h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.87R, best so far +1.25R, worst -0.11R. Target is 1.13R away. Held 1144 of 1920 five-minute bars (65h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
