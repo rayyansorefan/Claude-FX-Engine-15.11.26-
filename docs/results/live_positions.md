@@ -1,22 +1,21 @@
-# Live positions (written 2026-12-23 17:35 UTC)
+# Live positions (written 2026-12-23 17:45 UTC)
 
-Unfinished setups: 6
+Unfinished setups: 5
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.53R, best so far +0.51R, worst -0.96R. Target is 2.51R away. Held 1594 of 1920 five-minute bars (27h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.56R, best so far +0.51R, worst -0.96R. Target is 2.54R away. Held 1596 of 1920 five-minute bars (27h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.72R, best so far +1.25R, worst -0.11R. Target is 1.27R away. Held 1552 of 1920 five-minute bars (31h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.75R, best so far +1.25R, worst -0.11R. Target is 1.24R away. Held 1554 of 1920 five-minute bars (30h until the time limit).
 - EURJPY SHORT trend_pullback [TRIGGERED] created 2026-12-22 11:00
-  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised +0.29R, best so far +0.55R, worst -0.75R. Target is 1.69R away. Held 342 of 384 five-minute bars (4h until the time limit).
-- USDJPY LONG trend_pullback [TRIGGERED] created 2026-12-23 08:00
-  FILLED at 161.75600. entry 161.75000 stop 161.57584 target 162.09833. Unrealised +0.07R, best so far +1.12R, worst -0.30R. Target is 1.89R away. Held 114 of 384 five-minute bars (22h until the time limit).
+  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised +0.40R, best so far +0.74R, worst -0.75R. Target is 1.58R away. Held 344 of 384 five-minute bars (3h until the time limit).
 - EURUSD SHORT trend_pullback [TRIGGERED] created 2026-12-23 10:00
-  FILLED at 1.06809. entry 1.06815 stop 1.07013 target 1.06420. Unrealised +0.31R, best so far +0.84R, worst -0.29R. Target is 1.65R away. Held 81 of 384 five-minute bars (25h until the time limit).
+  FILLED at 1.06809. entry 1.06815 stop 1.07013 target 1.06420. Unrealised +0.15R, best so far +0.84R, worst -0.29R. Target is 1.82R away. Held 83 of 384 five-minute bars (25h until the time limit).
 - GBPUSD SHORT trend_pullback [TRIGGERED] created 2026-12-23 10:00
-  FILLED at 1.27643. entry 1.27649 stop 1.27926 target 1.27096. Unrealised +0.66R, best so far +1.21R, worst -0.20R. Target is 1.31R away. Held 83 of 384 five-minute bars (25h until the time limit).
+  FILLED at 1.27643. entry 1.27649 stop 1.27926 target 1.27096. Unrealised +0.48R, best so far +1.21R, worst -0.20R. Target is 1.49R away. Held 85 of 384 five-minute bars (25h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
+- USDJPY trend_pullback: STOP -1.11R at 2026-12-23 17:40 · best +1.12R, worst -1.08R · GAVE_BACK
 - USDCAD asia_breakout: TARGET +1.79R at 2026-12-23 14:50 · best +2.04R, worst -1.12R
 - AUDUSD trend_pullback: STOP -1.22R at 2026-12-23 11:40 · best +0.00R, worst -1.09R · WRONG_WAY
 - USDCAD range_reversion: TARGET +1.34R at 2026-12-23 07:05 · best +1.49R, worst -0.54R
@@ -31,4 +30,3 @@ Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it l
 - USDJPY asia_breakout: INVALIDATED +0.00R at 2026-12-21 09:05 · best +0.00R, worst -0.00R
 - EURUSD asia_breakout: TARGET +1.92R at 2026-12-18 13:55 · best +1.98R, worst -0.36R
 - EURGBP trend_pullback: STOP -1.24R at 2026-12-18 10:55 · best +0.19R, worst -1.30R · WRONG_WAY
-- NZDUSD E2_donchian: STOP -1.06R at 2026-12-17 21:15 · best +0.00R, worst -1.02R · WRONG_WAY
