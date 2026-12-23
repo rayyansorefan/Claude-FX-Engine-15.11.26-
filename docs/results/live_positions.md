@@ -1,13 +1,17 @@
-# Live positions (written 2026-12-23 07:55 UTC)
+# Live positions (written 2026-12-23 08:10 UTC)
 
-Unfinished setups: 3
+Unfinished setups: 5
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.50R, best so far +0.51R, worst -0.96R. Target is 2.48R away. Held 1478 of 1920 five-minute bars (37h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.45R, best so far +0.51R, worst -0.96R. Target is 2.43R away. Held 1481 of 1920 five-minute bars (37h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.51R, best so far +1.25R, worst -0.11R. Target is 1.49R away. Held 1436 of 1920 five-minute bars (40h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.61R, best so far +1.25R, worst -0.11R. Target is 1.38R away. Held 1439 of 1920 five-minute bars (40h until the time limit).
 - EURJPY SHORT trend_pullback [TRIGGERED] created 2026-12-22 11:00
-  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised +0.10R, best so far +0.55R, worst -0.75R. Target is 1.88R away. Held 226 of 384 five-minute bars (13h until the time limit).
+  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised +0.24R, best so far +0.55R, worst -0.75R. Target is 1.75R away. Held 229 of 384 five-minute bars (13h until the time limit).
+- USDCAD LONG asia_breakout [TRIGGERED] created 2026-12-23 08:00
+  FILLED at 1.43752. entry 1.43730 stop 1.43596 target 1.43999. Unrealised +0.19R, best so far +0.30R, worst -0.13R. Target is 1.66R away. Held 1 of 384 five-minute bars (32h until the time limit).
+- USDJPY LONG trend_pullback [TRIGGERED] created 2026-12-23 08:00
+  FILLED at 161.75600. entry 161.75000 stop 161.57584 target 162.09833. Unrealised +0.01R, best so far +0.01R, worst -0.20R. Target is 1.96R away. Held 1 of 384 five-minute bars (32h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
