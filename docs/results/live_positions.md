@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-23 08:40 UTC)
+# Live positions (written 2026-12-23 08:50 UTC)
 
 Unfinished setups: 5
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.43R, best so far +0.51R, worst -0.96R. Target is 2.41R away. Held 1487 of 1920 five-minute bars (36h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.52R, best so far +0.51R, worst -0.96R. Target is 2.49R away. Held 1489 of 1920 five-minute bars (36h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.50R, best so far +1.25R, worst -0.11R. Target is 1.49R away. Held 1445 of 1920 five-minute bars (40h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.46R, best so far +1.25R, worst -0.11R. Target is 1.53R away. Held 1447 of 1920 five-minute bars (39h until the time limit).
 - EURJPY SHORT trend_pullback [TRIGGERED] created 2026-12-22 11:00
-  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised +0.24R, best so far +0.55R, worst -0.75R. Target is 1.75R away. Held 235 of 384 five-minute bars (12h until the time limit).
+  FILLED at 172.80200. entry 172.80800 stop 173.22102 target 171.98196. Unrealised -0.09R, best so far +0.55R, worst -0.75R. Target is 2.08R away. Held 237 of 384 five-minute bars (12h until the time limit).
 - USDCAD LONG asia_breakout [TRIGGERED] created 2026-12-23 08:00
-  FILLED at 1.43752. entry 1.43730 stop 1.43596 target 1.43999. Unrealised -0.39R, best so far +0.30R, worst -0.49R. Target is 2.23R away. Held 7 of 384 five-minute bars (31h until the time limit).
+  FILLED at 1.43752. entry 1.43730 stop 1.43596 target 1.43999. Unrealised -0.38R, best so far +0.30R, worst -0.49R. Target is 2.22R away. Held 9 of 384 five-minute bars (31h until the time limit).
 - USDJPY LONG trend_pullback [TRIGGERED] created 2026-12-23 08:00
-  FILLED at 161.75600. entry 161.75000 stop 161.57584 target 162.09833. Unrealised +0.07R, best so far +0.12R, worst -0.30R. Target is 1.89R away. Held 7 of 384 five-minute bars (31h until the time limit).
+  FILLED at 161.75600. entry 161.75000 stop 161.57584 target 162.09833. Unrealised +0.18R, best so far +0.21R, worst -0.30R. Target is 1.78R away. Held 9 of 384 five-minute bars (31h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
