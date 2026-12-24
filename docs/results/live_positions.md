@@ -1,24 +1,23 @@
-# Live positions (written 2026-12-24 13:55 UTC)
+# Live positions (written 2026-12-24 14:10 UTC)
 
-Unfinished setups: 7
+Unfinished setups: 6
 
 - USDCHF LONG E2_donchian [TRIGGERED] created 2026-12-16 04:00
-  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.78R, best so far +0.51R, worst -0.96R. Target is 2.75R away. Held 1836 of 1920 five-minute bars (7h until the time limit).
+  FILLED at 0.87019. entry 0.87001 stop 0.86207 target 0.88589. Unrealised -0.82R, best so far +0.51R, worst -0.96R. Target is 2.80R away. Held 1839 of 1920 five-minute bars (7h until the time limit).
 - GBPJPY SHORT E2_donchian [TRIGGERED] created 2026-12-16 08:00
-  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.12R, best so far +1.25R, worst -0.11R. Target is 1.87R away. Held 1796 of 1920 five-minute bars (10h until the time limit).
-- EURUSD SHORT trend_pullback [TRIGGERED] created 2026-12-23 10:00
-  FILLED at 1.06809. entry 1.06815 stop 1.07013 target 1.06420. Unrealised -0.90R, best so far +0.84R, worst -1.01R. Target is 2.86R away. Held 325 of 384 five-minute bars (5h until the time limit).
+  FILLED at 207.16600. entry 207.17500 stop 208.55228 target 204.42043. Unrealised +0.16R, best so far +1.25R, worst -0.11R. Target is 1.83R away. Held 1799 of 1920 five-minute bars (10h until the time limit).
 - GBPUSD SHORT trend_pullback [TRIGGERED] created 2026-12-23 10:00
-  FILLED at 1.27643. entry 1.27649 stop 1.27926 target 1.27096. Unrealised -0.66R, best so far +1.21R, worst -0.91R. Target is 2.64R away. Held 327 of 384 five-minute bars (5h until the time limit).
+  FILLED at 1.27643. entry 1.27649 stop 1.27926 target 1.27096. Unrealised -0.68R, best so far +1.21R, worst -0.91R. Target is 2.65R away. Held 330 of 384 five-minute bars (4h until the time limit).
 - AUDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised +0.16R, best so far +0.24R, worst -0.19R. Target is 1.79R away. Held 118 of 576 five-minute bars (38h until the time limit).
+  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised +0.18R, best so far +0.24R, worst -0.19R. Target is 1.77R away. Held 121 of 576 five-minute bars (38h until the time limit).
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised +0.10R, best so far +0.13R, worst -0.31R. Target is 1.83R away. Held 118 of 576 five-minute bars (38h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised +0.15R, best so far +0.16R, worst -0.31R. Target is 1.78R away. Held 121 of 576 five-minute bars (38h until the time limit).
 - USDJPY LONG asia_breakout [TRIGGERED] created 2026-12-24 09:00
-  FILLED at 161.95400. entry 161.93900 stop 161.79792 target 162.22115. Unrealised +0.11R, best so far +0.24R, worst -0.39R. Target is 1.79R away. Held 58 of 384 five-minute bars (27h until the time limit).
+  FILLED at 161.95400. entry 161.93900 stop 161.79792 target 162.22115. Unrealised -0.26R, best so far +0.24R, worst -0.39R. Target is 2.16R away. Held 61 of 384 five-minute bars (27h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
+- EURUSD trend_pullback: STOP -1.14R at 2026-12-24 14:00 · best +0.84R, worst -1.15R · STALLED
 - EURGBP asia_breakout: STOP -1.32R at 2026-12-24 13:05 · best +0.12R, worst -1.22R · WRONG_WAY
 - EURJPY asia_breakout: STOP -1.18R at 2026-12-24 08:35 · best +0.00R, worst -1.16R · WRONG_WAY
 - EURJPY trend_pullback: TIMEOUT -0.04R at 2026-12-23 21:05 · best +0.74R, worst -0.75R · STALLED
@@ -33,4 +32,3 @@ Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it l
 - USDJPY asia_breakout: STOP -1.10R at 2026-12-22 11:25 · best +0.26R, worst -1.03R · WRONG_WAY
 - USDCAD asia_breakout: STOP -1.19R at 2026-12-22 08:25 · best +0.00R, worst -1.22R · WRONG_WAY
 - AUDUSD E2_donchian: TIMEOUT -0.06R at 2026-12-21 20:05 · best +1.42R, worst -0.64R · GAVE_BACK
-- EURJPY trend_pullback: TIMEOUT -0.00R at 2026-12-21 19:05 · best +1.69R, worst -0.89R · COST_DRAG
