@@ -1,4 +1,4 @@
-# Learning loop (written 2026-12-24 21:20 UTC)
+# Learning loop (written 2026-12-25 21:20 UTC)
 
 Exit in force for new setups: **none (frozen exit)**
 Bars before any promotion: 60+ live trades, CI lower bound > 0 (alpha 0.05/11), offline walk-forward test agrees, max one change per 14 days, auto-rollback after 40 trades.
