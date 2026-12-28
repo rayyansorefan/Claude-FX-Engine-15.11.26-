@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-28 17:00 UTC)
+# Live positions (written 2026-12-28 17:10 UTC)
 
 Unfinished setups: 5
 
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.54R, best so far +0.51R, worst -0.95R. Target is 2.47R away. Held 443 of 576 five-minute bars (11h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.57R, best so far +0.51R, worst -0.95R. Target is 2.51R away. Held 445 of 576 five-minute bars (11h until the time limit).
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.10R, best so far +0.32R, worst -0.25R. Target is 2.08R away. Held 107 of 1920 five-minute bars (151h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.04R, best so far +0.32R, worst -0.25R. Target is 2.02R away. Held 109 of 1920 five-minute bars (151h until the time limit).
 - EURUSD SHORT trend_pullback [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 1.06731. entry 1.06737 stop 1.07012 target 1.06186. Unrealised +0.15R, best so far +0.19R, worst -0.70R. Target is 1.83R away. Held 97 of 384 five-minute bars (24h until the time limit).
+  FILLED at 1.06731. entry 1.06737 stop 1.07012 target 1.06186. Unrealised +0.20R, best so far +0.19R, worst -0.70R. Target is 1.79R away. Held 99 of 384 five-minute bars (24h until the time limit).
 - GBPJPY SHORT range_reversion [TRIGGERED] created 2026-12-28 09:00
-  FILLED at 207.77500. entry 207.77500 stop 208.16286 target 207.19974. Unrealised +0.58R, best so far +0.61R, worst -0.85R. Target is 0.90R away. Held 95 of 288 five-minute bars (16h until the time limit).
+  FILLED at 207.77500. entry 207.77500 stop 208.16286 target 207.19974. Unrealised +0.56R, best so far +0.61R, worst -0.85R. Target is 0.92R away. Held 97 of 288 five-minute bars (16h until the time limit).
 - EURJPY SHORT range_reversion [TRIGGERED] created 2026-12-28 09:00
-  FILLED at 173.82500. entry 173.82500 stop 174.13308 target 173.39753. Unrealised +1.09R, best so far +1.29R, worst -0.95R. Target is 0.29R away. Held 95 of 288 five-minute bars (16h until the time limit).
+  FILLED at 173.82500. entry 173.82500 stop 174.13308 target 173.39753. Unrealised +1.03R, best so far +1.29R, worst -0.95R. Target is 0.36R away. Held 97 of 288 five-minute bars (16h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
