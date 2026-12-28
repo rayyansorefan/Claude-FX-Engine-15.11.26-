@@ -1,13 +1,13 @@
-# Live positions (written 2026-12-28 00:35 UTC)
+# Live positions (written 2026-12-28 00:45 UTC)
 
 Unfinished setups: 3
 
 - AUDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised -0.18R, best so far +0.63R, worst -0.61R. Target is 2.13R away. Held 246 of 576 five-minute bars (28h until the time limit).
+  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised -0.19R, best so far +0.63R, worst -0.61R. Target is 2.14R away. Held 248 of 576 five-minute bars (27h until the time limit).
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised +0.04R, best so far +0.51R, worst -0.31R. Target is 1.90R away. Held 246 of 576 five-minute bars (28h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.09R, best so far +0.51R, worst -0.31R. Target is 2.02R away. Held 248 of 576 five-minute bars (27h until the time limit).
 - USDJPY LONG asia_breakout [TRIGGERED] created 2026-12-24 09:00
-  FILLED at 161.95400. entry 161.93900 stop 161.79792 target 162.22115. Unrealised +0.18R, best so far +0.57R, worst -1.05R. Target is 1.71R away. Held 186 of 384 five-minute bars (16h until the time limit).
+  FILLED at 161.95400. entry 161.93900 stop 161.79792 target 162.22115. Unrealised -0.16R, best so far +0.57R, worst -1.05R. Target is 2.06R away. Held 188 of 384 five-minute bars (16h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
