@@ -1,14 +1,13 @@
-# Live positions (written 2026-12-28 07:05 UTC)
+# Live positions (written 2026-12-28 07:15 UTC)
 
-Unfinished setups: 2
+Unfinished setups: 1
 
-- AUDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised -0.79R, best so far +0.63R, worst -0.95R. Target is 2.74R away. Held 324 of 576 five-minute bars (21h until the time limit).
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.47R, best so far +0.51R, worst -0.76R. Target is 2.40R away. Held 324 of 576 five-minute bars (21h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.81R, best so far +0.51R, worst -0.95R. Target is 2.75R away. Held 326 of 576 five-minute bars (21h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
+- AUDUSD E1_strength: STOP -1.12R at 2026-12-28 07:15 · best +0.63R, worst -1.38R · STALLED
 - USDJPY asia_breakout: TARGET +1.80R at 2026-12-28 01:45 · best +1.99R, worst -1.05R
 - GBPJPY E2_donchian: TIMEOUT -0.05R at 2026-12-28 00:20 · best +1.25R, worst -0.32R · GAVE_BACK
 - USDCHF E2_donchian: STOP -1.08R at 2026-12-24 15:00 · best +0.51R, worst -1.05R · STALLED
@@ -23,4 +22,3 @@ Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it l
 - USDCAD range_reversion: TARGET +1.34R at 2026-12-23 07:05 · best +1.49R, worst -0.54R
 - NZDUSD asia_breakout: STOP -1.35R at 2026-12-23 04:55 · best +1.40R, worst -1.20R · GAVE_BACK
 - AUDUSD asia_breakout: STOP -1.30R at 2026-12-23 04:10 · best +0.92R, worst -1.20R · STALLED
-- GBPUSD E2_donchian: TIMEOUT +1.05R at 2026-12-23 00:30 · best +1.95R, worst -0.17R
