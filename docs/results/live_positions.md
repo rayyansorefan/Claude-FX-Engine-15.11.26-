@@ -1,11 +1,11 @@
-# Live positions (written 2026-12-28 03:45 UTC)
+# Live positions (written 2026-12-28 03:55 UTC)
 
 Unfinished setups: 2
 
 - AUDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised -0.79R, best so far +0.63R, worst -0.93R. Target is 2.75R away. Held 284 of 576 five-minute bars (24h until the time limit).
+  FILLED at 0.65173. entry 0.65157 stop 0.64855 target 0.65762. Unrealised -0.81R, best so far +0.63R, worst -0.93R. Target is 2.76R away. Held 286 of 576 five-minute bars (24h until the time limit).
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.56R, best so far +0.51R, worst -0.72R. Target is 2.49R away. Held 284 of 576 five-minute bars (24h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.70R, best so far +0.51R, worst -0.72R. Target is 2.63R away. Held 286 of 576 five-minute bars (24h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
