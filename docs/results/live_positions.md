@@ -1,17 +1,17 @@
-# Live positions (written 2026-12-28 08:10 UTC)
+# Live positions (written 2026-12-28 08:20 UTC)
 
 Unfinished setups: 5
 
 - NZDUSD LONG E1_strength [TRIGGERED] created 2026-12-24 04:00
-  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.80R, best so far +0.51R, worst -0.95R. Target is 2.73R away. Held 337 of 576 five-minute bars (20h until the time limit).
+  FILLED at 0.53882. entry 0.53862 stop 0.53583 target 0.54421. Unrealised -0.76R, best so far +0.51R, worst -0.95R. Target is 2.69R away. Held 339 of 576 five-minute bars (20h until the time limit).
 - AUDUSD SHORT asia_breakout [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 0.64845. entry 0.64851 stop 0.65003 target 0.64548. Unrealised +0.15R, best so far +0.16R, worst -0.13R. Target is 1.80R away. Held 1 of 384 five-minute bars (32h until the time limit).
+  FILLED at 0.64845. entry 0.64851 stop 0.65003 target 0.64548. Unrealised -0.14R, best so far +0.16R, worst -0.36R. Target is 2.10R away. Held 3 of 384 five-minute bars (32h until the time limit).
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.14R, best so far +0.17R, worst -0.02R. Target is 1.85R away. Held 1 of 1920 five-minute bars (160h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.12R, best so far +0.20R, worst -0.02R. Target is 1.87R away. Held 3 of 1920 five-minute bars (160h until the time limit).
 - GBPUSD SHORT trend_pullback [PUBLISHED] created 2026-12-28 08:00
-  not filled yet. entry 1.27547 stop 1.27849 target 1.26943. Expires in 3.8h. Price is +0.12R from entry (positive = entry still ahead).
+  not filled yet. entry 1.27547 stop 1.27849 target 1.26943. Expires in 3.7h. Price is +0.24R from entry (positive = entry still ahead).
 - EURUSD SHORT trend_pullback [PUBLISHED] created 2026-12-28 08:00
-  not filled yet. entry 1.06737 stop 1.07012 target 1.06186. Expires in 3.8h. Price is +0.13R from entry (positive = entry still ahead).
+  not filled yet. entry 1.06737 stop 1.07012 target 1.06186. Expires in 3.7h. Price is +0.26R from entry (positive = entry still ahead).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
