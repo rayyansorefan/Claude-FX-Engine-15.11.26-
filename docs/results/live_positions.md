@@ -1,13 +1,17 @@
-# Live positions (written 2026-12-30 08:50 UTC)
+# Live positions (written 2026-12-30 09:00 UTC)
 
-Unfinished setups: 3
+Unfinished setups: 5
 
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.30R, best so far +0.32R, worst -0.88R. Target is 2.28R away. Held 585 of 1920 five-minute bars (111h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.26R, best so far +0.32R, worst -0.88R. Target is 2.24R away. Held 587 of 1920 five-minute bars (111h until the time limit).
 - AUDUSD SHORT asia_breakout [TRIGGERED] created 2026-12-30 08:00
-  FILLED at 0.64835. entry 0.64845 stop 0.64961 target 0.64613. Unrealised -0.22R, best so far +0.50R, worst -0.39R. Target is 2.14R away. Held 9 of 384 five-minute bars (31h until the time limit).
+  FILLED at 0.64835. entry 0.64845 stop 0.64961 target 0.64613. Unrealised +0.02R, best so far +0.50R, worst -0.39R. Target is 1.90R away. Held 11 of 384 five-minute bars (31h until the time limit).
 - NZDUSD SHORT trend_pullback [TRIGGERED] created 2026-12-30 08:00
-  FILLED at 0.53543. entry 0.53549 stop 0.53729 target 0.53189. Unrealised -0.21R, best so far +0.00R, worst -0.37R. Target is 2.17R away. Held 5 of 384 five-minute bars (32h until the time limit).
+  FILLED at 0.53543. entry 0.53549 stop 0.53729 target 0.53189. Unrealised +0.09R, best so far +0.04R, worst -0.37R. Target is 1.87R away. Held 7 of 384 five-minute bars (31h until the time limit).
+- USDCAD LONG asia_breakout [PUBLISHED] created 2026-12-30 09:00
+  not filled yet. entry 1.44260 stop 1.44091 target 1.44598. Expires in 4.0h. Price is +0.00R from entry (positive = entry still ahead).
+- EURGBP SHORT trend_pullback [PUBLISHED] created 2026-12-30 09:00
+  not filled yet. entry 0.83446 stop 0.83566 target 0.83207. Expires in 4.0h. Price is +0.12R from entry (positive = entry still ahead).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
