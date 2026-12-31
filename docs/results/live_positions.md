@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-31 21:35 UTC)
+# Live positions (written 2026-12-31 21:45 UTC)
 
 Unfinished setups: 4
 
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.40R, best so far +0.42R, worst -0.88R. Target is 1.58R away. Held 1026 of 1920 five-minute bars (74h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.39R, best so far +0.43R, worst -0.88R. Target is 1.59R away. Held 1028 of 1920 five-minute bars (74h until the time limit).
 - EURUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.94R, best so far +0.99R, worst -0.37R. Target is 1.05R away. Held 210 of 1920 five-minute bars (142h until the time limit).
+  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.92R, best so far +0.99R, worst -0.37R. Target is 1.07R away. Held 212 of 1920 five-minute bars (142h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.35R, best so far +0.42R, worst -0.46R. Target is 1.64R away. Held 210 of 1920 five-minute bars (142h until the time limit).
+  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.36R, best so far +0.42R, worst -0.46R. Target is 1.64R away. Held 212 of 1920 five-minute bars (142h until the time limit).
 - EURGBP SHORT E1_strength [TRIGGERED] created 2026-12-31 16:00
-  FILLED at 0.83227. entry 0.83233 stop 0.83453 target 0.82792. Unrealised +0.09R, best so far +0.25R, worst -0.18R. Target is 1.89R away. Held 66 of 576 five-minute bars (42h until the time limit).
+  FILLED at 0.83227. entry 0.83233 stop 0.83453 target 0.82792. Unrealised +0.04R, best so far +0.25R, worst -0.18R. Target is 1.94R away. Held 68 of 576 five-minute bars (42h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
