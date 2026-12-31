@@ -1,15 +1,15 @@
-# Live positions (written 2026-12-31 17:15 UTC)
+# Live positions (written 2026-12-31 17:30 UTC)
 
 Unfinished setups: 4
 
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.29R, best so far +0.32R, worst -0.88R. Target is 1.69R away. Held 974 of 1920 five-minute bars (79h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised +0.27R, best so far +0.32R, worst -0.88R. Target is 1.71R away. Held 977 of 1920 five-minute bars (79h until the time limit).
 - EURUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.78R, best so far +0.78R, worst -0.37R. Target is 1.21R away. Held 158 of 1920 five-minute bars (147h until the time limit).
+  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.77R, best so far +0.80R, worst -0.37R. Target is 1.22R away. Held 161 of 1920 five-minute bars (147h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.16R, best so far +0.42R, worst -0.46R. Target is 1.83R away. Held 158 of 1920 five-minute bars (147h until the time limit).
+  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.14R, best so far +0.42R, worst -0.46R. Target is 1.85R away. Held 161 of 1920 five-minute bars (147h until the time limit).
 - EURGBP SHORT E1_strength [TRIGGERED] created 2026-12-31 16:00
-  FILLED at 0.83227. entry 0.83233 stop 0.83453 target 0.82792. Unrealised +0.19R, best so far +0.21R, worst -0.18R. Target is 1.79R away. Held 14 of 576 five-minute bars (47h until the time limit).
+  FILLED at 0.83227. entry 0.83233 stop 0.83453 target 0.82792. Unrealised +0.22R, best so far +0.21R, worst -0.18R. Target is 1.76R away. Held 17 of 576 five-minute bars (47h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
