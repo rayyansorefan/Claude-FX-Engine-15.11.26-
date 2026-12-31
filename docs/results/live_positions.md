@@ -1,21 +1,21 @@
-# Live positions (written 2026-12-31 08:35 UTC)
+# Live positions (written 2026-12-31 08:45 UTC)
 
 Unfinished setups: 7
 
 - USDJPY LONG E2_donchian [TRIGGERED] created 2026-12-28 08:00
-  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.24R, best so far +0.32R, worst -0.88R. Target is 2.22R away. Held 870 of 1920 five-minute bars (88h until the time limit).
+  FILLED at 162.68300. entry 162.67000 stop 161.94501 target 164.11999. Unrealised -0.17R, best so far +0.32R, worst -0.88R. Target is 2.15R away. Held 872 of 1920 five-minute bars (87h until the time limit).
 - NZDUSD SHORT trend_pullback [TRIGGERED] created 2026-12-30 08:00
-  FILLED at 0.53543. entry 0.53549 stop 0.53729 target 0.53189. Unrealised +1.31R, best so far +1.72R, worst -0.82R. Target is 0.66R away. Held 290 of 384 five-minute bars (8h until the time limit).
+  FILLED at 0.53543. entry 0.53549 stop 0.53729 target 0.53189. Unrealised +1.23R, best so far +1.72R, worst -0.82R. Target is 0.74R away. Held 292 of 384 five-minute bars (8h until the time limit).
 - EURGBP SHORT trend_pullback [TRIGGERED] created 2026-12-30 09:00
-  FILLED at 0.83440. entry 0.83446 stop 0.83566 target 0.83207. Unrealised +0.65R, best so far +0.70R, worst -0.68R. Target is 1.29R away. Held 282 of 384 five-minute bars (8h until the time limit).
+  FILLED at 0.83440. entry 0.83446 stop 0.83566 target 0.83207. Unrealised +0.74R, best so far +0.81R, worst -0.68R. Target is 1.20R away. Held 284 of 384 five-minute bars (8h until the time limit).
 - EURUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.27R, best so far +0.67R, worst -0.09R. Target is 1.71R away. Held 54 of 1920 five-minute bars (156h until the time limit).
+  FILLED at 1.05915. entry 1.05922 stop 1.06464 target 1.04838. Unrealised +0.26R, best so far +0.67R, worst -0.09R. Target is 1.73R away. Held 56 of 1920 five-minute bars (155h until the time limit).
 - GBPUSD SHORT E2_donchian [TRIGGERED] created 2026-12-31 04:00
-  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.09R, best so far +0.42R, worst -0.13R. Target is 1.90R away. Held 54 of 1920 five-minute bars (156h until the time limit).
+  FILLED at 1.26935. entry 1.26941 stop 1.27698 target 1.25426. Unrealised +0.05R, best so far +0.42R, worst -0.13R. Target is 1.95R away. Held 56 of 1920 five-minute bars (155h until the time limit).
 - USDCHF LONG asia_breakout [TRIGGERED] created 2026-12-31 08:00
-  FILLED at 0.87138. entry 0.87124 stop 0.86964 target 0.87444. Unrealised +0.46R, best so far +0.93R, worst -0.13R. Target is 1.46R away. Held 6 of 384 five-minute bars (32h until the time limit).
+  FILLED at 0.87138. entry 0.87124 stop 0.86964 target 0.87444. Unrealised +0.49R, best so far +0.93R, worst -0.13R. Target is 1.42R away. Held 8 of 384 five-minute bars (31h until the time limit).
 - EURJPY SHORT asia_breakout [TRIGGERED] created 2026-12-31 08:00
-  FILLED at 171.74100. entry 171.74700 stop 171.98873 target 171.26354. Unrealised -0.60R, best so far +0.90R, worst -0.78R. Target is 2.57R away. Held 6 of 384 five-minute bars (32h until the time limit).
+  FILLED at 171.74100. entry 171.74700 stop 171.98873 target 171.26354. Unrealised -0.85R, best so far +0.90R, worst -0.97R. Target is 2.82R away. Held 8 of 384 five-minute bars (31h until the time limit).
 
 Last 15 finished: reason, net R, best point reached (MFE), worst (MAE), why it lost (when it lost)
 
